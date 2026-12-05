@@ -1,0 +1,306 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1592697440343162880",
+    "conversation_id": "2111043933233168564",
+    "created_at": "2026-10-16T10:37:49.000Z",
+    "display_text_range": [
+      0,
+      4
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-16T11:37:49.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2111043933233168564"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Yuki_na0107/st…",
+          "end": 28,
+          "expanded_url": "https://twitter.com/Yuki_na0107/status/2110742344618344894",
+          "start": 5,
+          "url": "https://t.co/sk0x2rweF0"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111043933233168564",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110742344618344894",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我喜欢你 https://t.co/sk0x2rweF0"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1104,
+        "media_key": "3_2110742329242136578",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUrc9xrbsAIdSgj.jpg",
+        "width": 736
+      },
+      {
+        "height": 720,
+        "media_key": "3_2110742329208516608",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUrc9xjasAACHxj.jpg",
+        "width": 720
+      },
+      {
+        "height": 637,
+        "media_key": "3_2110742329179172864",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUrc9xca8AAUAEe.jpg",
+        "width": 637
+      },
+      {
+        "height": 761,
+        "media_key": "3_2110742329187516418",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUrc9xeaQAIZy-X.jpg",
+        "width": 1199
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1592697440343162880",
+        "conversation_id": "2111043933233168564",
+        "created_at": "2026-10-16T10:37:49.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T11:37:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111043933233168564"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Yuki_na0107/st…",
+              "end": 28,
+              "expanded_url": "https://twitter.com/Yuki_na0107/status/2110742344618344894",
+              "start": 5,
+              "url": "https://t.co/sk0x2rweF0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111043933233168564",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110742344618344894",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我喜欢你 https://t.co/sk0x2rweF0"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2110742329242136578",
+            "3_2110742329208516608",
+            "3_2110742329179172864",
+            "3_2110742329187516418"
+          ]
+        },
+        "author_id": "2030265022488997888",
+        "conversation_id": "2110742344618344894",
+        "created_at": "2026-10-15T14:39:25.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T15:39:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110742344618344894"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/l6dLdQAywL",
+              "end": 40,
+              "expanded_url": "https://x.com/Yuki_na0107/status/2110742344618344894/photo/1",
+              "media_key": "3_2110742329242136578",
+              "start": 17,
+              "url": "https://t.co/l6dLdQAywL"
+            },
+            {
+              "display_url": "pic.x.com/l6dLdQAywL",
+              "end": 40,
+              "expanded_url": "https://x.com/Yuki_na0107/status/2110742344618344894/photo/1",
+              "media_key": "3_2110742329208516608",
+              "start": 17,
+              "url": "https://t.co/l6dLdQAywL"
+            },
+            {
+              "display_url": "pic.x.com/l6dLdQAywL",
+              "end": 40,
+              "expanded_url": "https://x.com/Yuki_na0107/status/2110742344618344894/photo/1",
+              "media_key": "3_2110742329179172864",
+              "start": 17,
+              "url": "https://t.co/l6dLdQAywL"
+            },
+            {
+              "display_url": "pic.x.com/l6dLdQAywL",
+              "end": 40,
+              "expanded_url": "https://x.com/Yuki_na0107/status/2110742344618344894/photo/1",
+              "media_key": "3_2110742329187516418",
+              "start": 17,
+              "url": "https://t.co/l6dLdQAywL"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110742344618344894",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2110742329242136578"
+          },
+          {
+            "media_key": "3_2110742329208516608"
+          },
+          {
+            "media_key": "3_2110742329179172864"
+          },
+          {
+            "media_key": "3_2110742329187516418"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 544,
+          "impression_count": 60018,
+          "like_count": 6451,
+          "quote_count": 6,
+          "reply_count": 5,
+          "retweet_count": 325
+        },
+        "reply_settings": "everyone",
+        "text": "これのせいで2万回ぐらい死んでる https://t.co/l6dLdQAywL"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-16T01:54:11.000Z",
+        "description": "🇭🇰🇯🇵/中文、廣東話、日本語、Eng/坐标广州/ENTJ/友跨🤗/💊四年药圈老资历/ASD/享受的体验：去抑制，焦虑解除，动力增强，解离，三高的幻，pr样、阿片样欣快/音游爱好者/maimai/ボカロ/ACG/超绝超赞喜欢生物化学and药理/互fo\nいぬ酱.疑？:@NanoCatfish",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 145,
+                "start": 133,
+                "username": "NanoCatfish"
+              }
+            ]
+          }
+        },
+        "id": "1592697440343162880",
+        "is_identity_verified": false,
+        "location": "九龍城寨廟街叉燒檔閣樓地鋪",
+        "most_recent_tweet_id": "2111043933233168564",
+        "name": "蛍_ヨホタル",
+        "pinned_tweet_id": "1928846227791294534",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1592697440343162880/1786898085",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1926727434595942400/rPrc1BdV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 258,
+          "following_count": 211,
+          "like_count": 1351,
+          "listed_count": 0,
+          "media_count": 135,
+          "tweet_count": 1202
+        },
+        "url": "",
+        "username": "akenohotaru",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-07T12:53:28.000Z",
+        "description": "マジで超かぐや姫はまってます！！初心者だけどよろしくお願いします！！\nこう見えても最推しは彩葉です\n超かぐや姫好きそうな人絶対フォロバ\n気軽にゆきなって呼んでね〜",
+        "id": "2030265022488997888",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111043574985073116",
+        "name": "ゆきな",
+        "pinned_tweet_id": "2107835800562143282",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2030265022488997888/1791817108",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107821067897384960/zNxMhkor_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 187,
+          "following_count": 154,
+          "like_count": 1482,
+          "listed_count": 0,
+          "media_count": 23,
+          "tweet_count": 634
+        },
+        "url": "",
+        "username": "Yuki_na0107",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

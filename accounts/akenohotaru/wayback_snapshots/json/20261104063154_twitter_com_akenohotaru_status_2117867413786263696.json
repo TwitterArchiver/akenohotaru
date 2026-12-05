@@ -1,0 +1,221 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1592697440343162880",
+    "conversation_id": "2117867413786263696",
+    "created_at": "2026-11-04T06:31:54.000Z",
+    "display_text_range": [
+      0,
+      57
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-04T07:31:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2117867413786263696"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/oklou82/status…",
+          "end": 81,
+          "expanded_url": "https://twitter.com/oklou82/status/2117813609602613462",
+          "start": 58,
+          "url": "https://t.co/WM8xqUafzM"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117867413786263696",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117813609602613462",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "卧槽兄弟这哪用开，左边搓个苯环右边搓个含氮六元杂环上面在找个有酯基的树枝，最后拿502把这三个东西粘起来不就行了吗 https://t.co/WM8xqUafzM"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1592697440343162880",
+        "conversation_id": "2117867413786263696",
+        "created_at": "2026-11-04T06:31:54.000Z",
+        "display_text_range": [
+          0,
+          57
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T07:31:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117867413786263696"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/oklou82/status…",
+              "end": 81,
+              "expanded_url": "https://twitter.com/oklou82/status/2117813609602613462",
+              "start": 58,
+              "url": "https://t.co/WM8xqUafzM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117867413786263696",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117813609602613462",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "卧槽兄弟这哪用开，左边搓个苯环右边搓个含氮六元杂环上面在找个有酯基的树枝，最后拿502把这三个东西粘起来不就行了吗 https://t.co/WM8xqUafzM"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1903126320697184257",
+        "conversation_id": "2117578557312631025",
+        "created_at": "2026-11-04T02:58:06.000Z",
+        "display_text_range": [
+          13,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T03:58:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117813609602613462"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1592697440343162880",
+              "start": 0,
+              "username": "akenohotaru"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117813609602613462",
+        "in_reply_to_user_id": "1592697440343162880",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 16,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117578557312631025",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@akenohotaru 卧槽 速释哌甲酯怎么开"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-16T01:54:11.000Z",
+        "description": "只是个人的小垃圾站/中文、廣東話、日本語、Eng/坐标广州/ENTJ/友跨🤗/💊四年药圈老资历/神农尝百草在世/ASD/enjoy：去抑制、微躁狂、动力增强，解离，三高的幻，生理及心理欣快/音游爱好者/maimai/J-POP、ボカロ、Hardcore、ACG/喜欢研究生物化学药理/互fo",
+        "id": "1592697440343162880",
+        "is_identity_verified": false,
+        "location": "九龍城寨廟街叉燒檔閣樓地鋪",
+        "most_recent_tweet_id": "2117867413786263696",
+        "name": "蛍_ヨホタル",
+        "pinned_tweet_id": "1928846227791294534",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1592697440343162880/1786898085",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1926727434595942400/rPrc1BdV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 265,
+          "following_count": 225,
+          "like_count": 1535,
+          "listed_count": 0,
+          "media_count": 167,
+          "tweet_count": 1355
+        },
+        "url": "",
+        "username": "akenohotaru",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-03-21T16:47:36.000Z",
+        "description": "",
+        "id": "1903126320697184257",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117856967087821077",
+        "name": "本质公狗",
+        "pinned_tweet_id": "2112923557676400735",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1903126320697184257/1793714208",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117570541334999040/WCTWXQt-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 201,
+          "following_count": 194,
+          "like_count": 14529,
+          "listed_count": 0,
+          "media_count": 854,
+          "tweet_count": 8265
+        },
+        "url": "",
+        "username": "oklou82",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

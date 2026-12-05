@@ -1,0 +1,416 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2112812385534951425"
+      ],
+      "media_source_tweet_id": [
+        "2112812396704333897"
+      ]
+    },
+    "author_id": "1592697440343162880",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2113166098627752286",
+    "created_at": "2026-10-22T07:10:33.000Z",
+    "display_text_range": [
+      0,
+      72
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-22T08:10:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113166098627752286"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2098426844244779009",
+          "start": 3,
+          "username": "vikasjkn"
+        },
+        {
+          "end": 23,
+          "id": "1720665183188922368",
+          "start": 18,
+          "username": "grok"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/J4NFTCzKQ4",
+          "end": 72,
+          "expanded_url": "https://x.com/vikasjkn/status/2112812396704333897/photo/1",
+          "media_key": "3_2112812385534951425",
+          "start": 49,
+          "url": "https://t.co/J4NFTCzKQ4"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113166098627752286",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "3_2112812385534951425"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 131
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112812396704333897",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @vikasjkn: Hey @grok remove the Best AI model https://t.co/J4NFTCzKQ4"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1184,
+        "media_key": "3_2112812385534951425",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVI3q6TbQAENvTh.jpg",
+        "width": 1328
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112812385534951425"
+          ],
+          "media_source_tweet_id": [
+            "2112812396704333897"
+          ]
+        },
+        "author_id": "1592697440343162880",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2113166098627752286",
+        "created_at": "2026-10-22T07:10:33.000Z",
+        "display_text_range": [
+          0,
+          72
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T08:10:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113166098627752286"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2098426844244779009",
+              "start": 3,
+              "username": "vikasjkn"
+            },
+            {
+              "end": 23,
+              "id": "1720665183188922368",
+              "start": 18,
+              "username": "grok"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/J4NFTCzKQ4",
+              "end": 72,
+              "expanded_url": "https://x.com/vikasjkn/status/2112812396704333897/photo/1",
+              "media_key": "3_2112812385534951425",
+              "start": 49,
+              "url": "https://t.co/J4NFTCzKQ4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113166098627752286",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2112812385534951425"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 131
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112812396704333897",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @vikasjkn: Hey @grok remove the Best AI model https://t.co/J4NFTCzKQ4"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112812385534951425"
+          ]
+        },
+        "author_id": "2098426844244779009",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2112812396704333897",
+        "created_at": "2026-10-21T07:45:04.000Z",
+        "display_text_range": [
+          0,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T08:45:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112812396704333897"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1720665183188922368",
+              "start": 4,
+              "username": "grok"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/J4NFTCzKQ4",
+              "end": 58,
+              "expanded_url": "https://x.com/vikasjkn/status/2112812396704333897/photo/1",
+              "media_key": "3_2112812385534951425",
+              "start": 35,
+              "url": "https://t.co/J4NFTCzKQ4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112812396704333897",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2112812385534951425"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1423,
+          "impression_count": 2488249,
+          "like_count": 6437,
+          "quote_count": 9,
+          "reply_count": 87,
+          "retweet_count": 131
+        },
+        "reply_settings": "everyone",
+        "text": "Hey @grok remove the Best AI model https://t.co/J4NFTCzKQ4"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-16T01:54:11.000Z",
+        "description": "🇭🇰🇯🇵/中文、廣東話、日本語、Eng/坐标广州/ENTJ/友跨🤗/💊四年药圈老资历/ASD/享受的体验：去抑制，焦虑解除，动力增强，解离，三高的幻，pr样、阿片样欣快/音游爱好者/maimai/ボカロ/Hardcore/ACG/超绝超赞喜欢生物化学and药理/互fo\nいぬ酱.疑？:@NanoCatfish",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 154,
+                "start": 142,
+                "username": "NanoCatfish"
+              }
+            ]
+          }
+        },
+        "id": "1592697440343162880",
+        "is_identity_verified": false,
+        "location": "九龍城寨廟街叉燒檔閣樓地鋪",
+        "most_recent_tweet_id": "2113166098627752286",
+        "name": "蛍_ヨホタル",
+        "pinned_tweet_id": "1928846227791294534",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1592697440343162880/1786898085",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1926727434595942400/rPrc1BdV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 259,
+          "following_count": 213,
+          "like_count": 1419,
+          "listed_count": 0,
+          "media_count": 141,
+          "tweet_count": 1249
+        },
+        "url": "",
+        "username": "akenohotaru",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-11T15:03:16.000Z",
+        "description": "Full stack developer | Tech & AI",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/amazingindeals1",
+                "end": 23,
+                "expanded_url": "https://t.me/amazingindeals1",
+                "start": 0,
+                "url": "https://t.co/UPIK6J0bmN"
+              }
+            ]
+          }
+        },
+        "id": "2098426844244779009",
+        "is_identity_verified": false,
+        "location": "India",
+        "most_recent_tweet_id": "2113164922049974774",
+        "name": "Vikas",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2098426844244779009/1790660104",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098730832215343104/rV-y784h_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1784,
+          "following_count": 1697,
+          "like_count": 8825,
+          "listed_count": 0,
+          "media_count": 196,
+          "tweet_count": 4718
+        },
+        "url": "https://t.co/UPIK6J0bmN",
+        "username": "vikasjkn",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/2108973816865067008/eES3dbLy_bigger.jpg",
+          "description": "SpaceX Super Intelligence",
+          "url": "https://twitter.com/SpaceXSI",
+          "user_id": [
+            "1661523610111193088"
+          ]
+        },
+        "created_at": "2023-11-04T04:52:34.000Z",
+        "description": "@grok it",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 5,
+                "start": 0,
+                "username": "grok"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "grok.com/download",
+                "end": 23,
+                "expanded_url": "http://grok.com/download",
+                "start": 0,
+                "url": "https://t.co/fqNKQSjjG9"
+              }
+            ]
+          }
+        },
+        "id": "1720665183188922368",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2113166114301575417",
+        "name": "Grok",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720665183188922368/1778202520",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2057885623374290944/lmj0pawP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9199219,
+          "following_count": 4,
+          "like_count": 146,
+          "listed_count": 7872,
+          "media_count": 4026797,
+          "tweet_count": 142701060
+        },
+        "url": "https://t.co/fqNKQSjjG9",
+        "username": "grok",
+        "verified": true,
+        "verified_type": "business"
+      }
+    ]
+  }
+}

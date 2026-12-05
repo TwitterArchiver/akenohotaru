@@ -1,0 +1,235 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1592697440343162880",
+    "conversation_id": "2113834908724662657",
+    "created_at": "2026-10-24T03:28:10.000Z",
+    "display_text_range": [
+      0,
+      43
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-24T04:28:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2113834908724662657"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/akenohotaru/st…",
+          "end": 67,
+          "expanded_url": "https://twitter.com/akenohotaru/status/2113834607460397134",
+          "start": 44,
+          "url": "https://t.co/1xjjpDMbbc"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113834908724662657",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113834607460397134",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "一起床就看到单删完我全部方式？那你记得也取fo我，如果你看到这条贴，我骂的就是你啊傻狗 https://t.co/1xjjpDMbbc"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1369,
+        "media_key": "3_2113834600158162944",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVXZXohbcAA6_Up.jpg",
+        "width": 1130
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1592697440343162880",
+        "conversation_id": "2113834908724662657",
+        "created_at": "2026-10-24T03:28:10.000Z",
+        "display_text_range": [
+          0,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T04:28:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113834908724662657"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/akenohotaru/st…",
+              "end": 67,
+              "expanded_url": "https://twitter.com/akenohotaru/status/2113834607460397134",
+              "start": 44,
+              "url": "https://t.co/1xjjpDMbbc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113834908724662657",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113834607460397134",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "一起床就看到单删完我全部方式？那你记得也取fo我，如果你看到这条贴，我骂的就是你啊傻狗 https://t.co/1xjjpDMbbc"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113834600158162944"
+          ]
+        },
+        "author_id": "1592697440343162880",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2113834607460397134",
+        "created_at": "2026-10-24T03:26:58.000Z",
+        "display_text_range": [
+          0,
+          142
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T04:26:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113834607460397134"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/UtwSlebOjq",
+              "end": 166,
+              "expanded_url": "https://x.com/akenohotaru/status/2113834607460397134/photo/1",
+              "media_key": "3_2113834600158162944",
+              "start": 143,
+              "url": "https://t.co/UtwSlebOjq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113834607460397134",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2113834600158162944"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 0,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我操你妈个臭傻逼，你这个脑残一点情商都没有，就不要出来叫人玩啊？老子在乎你那鸡巴破钱吗老子一盒专注达就120啊？没钱还装个老板一样安排你安排了个鸡巴捞嘿跟我玩单删老子特地请了假过来陪你你这个傻狗双相一脑子有病就吃氯氮平奥氮平奎硫平碳酸锂。我他妈嗑药还轮到你歧视我了 脑残关你鸡巴卵事啊 https://t.co/UtwSlebOjq"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-16T01:54:11.000Z",
+        "description": "🇭🇰🇯🇵/中文、廣東話、日本語、Eng/坐标广州/ENTJ/友跨🤗/💊四年药圈老资历/ASD/享受的体验：去抑制，焦虑解除，动力增强，解离，三高的幻，pr样、阿片样欣快/音游爱好者/maimai/ボカロ/Hardcore/ACG/超绝超赞喜欢生物化学and药理/互fo\nいぬ酱.疑？:@NanoCatfish",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 154,
+                "start": 142,
+                "username": "NanoCatfish"
+              }
+            ]
+          }
+        },
+        "id": "1592697440343162880",
+        "is_identity_verified": false,
+        "location": "九龍城寨廟街叉燒檔閣樓地鋪",
+        "most_recent_tweet_id": "2113834908724662657",
+        "name": "蛍_ヨホタル",
+        "pinned_tweet_id": "1928846227791294534",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1592697440343162880/1786898085",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1926727434595942400/rPrc1BdV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 259,
+          "following_count": 213,
+          "like_count": 1425,
+          "listed_count": 0,
+          "media_count": 144,
+          "tweet_count": 1261
+        },
+        "url": "",
+        "username": "akenohotaru",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

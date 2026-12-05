@@ -1,0 +1,206 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1592697440343162880",
+    "conversation_id": "2117541996827128091",
+    "created_at": "2026-11-03T08:58:48.000Z",
+    "display_text_range": [
+      0,
+      4
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-03T09:58:48.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2117541996827128091"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/en1gmaC0dex/st…",
+          "end": 28,
+          "expanded_url": "https://twitter.com/en1gmaC0dex/status/2117385272812069081",
+          "start": 5,
+          "url": "https://t.co/lCVdFqMIkk"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117541996827128091",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117385272812069081",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "这是真的 https://t.co/lCVdFqMIkk"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1592697440343162880",
+        "conversation_id": "2117541996827128091",
+        "created_at": "2026-11-03T08:58:48.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T09:58:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117541996827128091"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/en1gmaC0dex/st…",
+              "end": 28,
+              "expanded_url": "https://twitter.com/en1gmaC0dex/status/2117385272812069081",
+              "start": 5,
+              "url": "https://t.co/lCVdFqMIkk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117541996827128091",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117385272812069081",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "这是真的 https://t.co/lCVdFqMIkk"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1471561448656572416",
+        "conversation_id": "2117385272812069081",
+        "created_at": "2026-11-02T22:36:02.000Z",
+        "display_text_range": [
+          0,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T23:36:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117385272812069081"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2117385272812069081",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 11296,
+          "like_count": 173,
+          "quote_count": 6,
+          "reply_count": 61,
+          "retweet_count": 11
+        },
+        "reply_settings": "everyone",
+        "text": "玩英雄联盟的人是不可能善良的"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-16T01:54:11.000Z",
+        "description": "只是个人的小垃圾站/中文、廣東話、日本語、Eng/坐标广州/ENTJ/友跨🤗/💊四年药圈老资历/神农尝百草在世/ASD/enjoy：去抑制、微躁狂、动力增强，解离，三高的幻，生理及心理欣快/音游爱好者/maimai/J-POP、ボカロ、Hardcore、ACG/喜欢研究生物化学药理/互fo",
+        "id": "1592697440343162880",
+        "is_identity_verified": false,
+        "location": "九龍城寨廟街叉燒檔閣樓地鋪",
+        "most_recent_tweet_id": "2117541996827128091",
+        "name": "蛍_ヨホタル",
+        "pinned_tweet_id": "1928846227791294534",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1592697440343162880/1786898085",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1926727434595942400/rPrc1BdV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 263,
+          "following_count": 223,
+          "like_count": 1528,
+          "listed_count": 0,
+          "media_count": 165,
+          "tweet_count": 1348
+        },
+        "url": "",
+        "username": "akenohotaru",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-12-16T19:23:00.000Z",
+        "description": "我想去看看这个世界",
+        "id": "1471561448656572416",
+        "is_identity_verified": false,
+        "location": "生命奥秘研究层",
+        "most_recent_tweet_id": "2117398343676752243",
+        "name": "蒙恩",
+        "pinned_tweet_id": "1983775698872627514",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1471561448656572416/1639683825",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114800756218019840/RUXzQEPP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 30,
+          "following_count": 830,
+          "like_count": 10023,
+          "listed_count": 0,
+          "media_count": 88,
+          "tweet_count": 1879
+        },
+        "url": "",
+        "username": "en1gmaC0dex",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

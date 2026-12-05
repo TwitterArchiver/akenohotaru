@@ -1,0 +1,348 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2111447436896149504",
+        "3_2111447436883632128"
+      ],
+      "media_source_tweet_id": [
+        "2111447443686715703",
+        "2111447443686715703"
+      ]
+    },
+    "author_id": "1592697440343162880",
+    "conversation_id": "2111684547658326232",
+    "created_at": "2026-10-18T05:03:24.000Z",
+    "display_text_range": [
+      0,
+      60
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-18T06:03:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111684547658326232"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "2059248928709828608",
+          "start": 3,
+          "username": "Lips_Creator777"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/6O9hkmdZ7l",
+          "end": 60,
+          "expanded_url": "https://x.com/Lips_Creator777/status/2111447443686715703/photo/1",
+          "media_key": "3_2111447436896149504",
+          "start": 37,
+          "url": "https://t.co/6O9hkmdZ7l"
+        },
+        {
+          "display_url": "pic.x.com/6O9hkmdZ7l",
+          "end": 60,
+          "expanded_url": "https://x.com/Lips_Creator777/status/2111447443686715703/photo/1",
+          "media_key": "3_2111447436883632128",
+          "start": 37,
+          "url": "https://t.co/6O9hkmdZ7l"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111684547658326232",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2111447436896149504"
+      },
+      {
+        "media_key": "3_2111447436883632128"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 365
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111447443686715703",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Lips_Creator777: 温暖差の激しすぎる霊夢ちゃん… https://t.co/6O9hkmdZ7l"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2111447436896149504",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU1eQcYaoAA9dVQ.jpg",
+        "width": 1366
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2111447436883632128",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU1eQcVboAAerCP.jpg",
+        "width": 1340
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111447436896149504",
+            "3_2111447436883632128"
+          ],
+          "media_source_tweet_id": [
+            "2111447443686715703",
+            "2111447443686715703"
+          ]
+        },
+        "author_id": "1592697440343162880",
+        "conversation_id": "2111684547658326232",
+        "created_at": "2026-10-18T05:03:24.000Z",
+        "display_text_range": [
+          0,
+          60
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T06:03:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111684547658326232"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "2059248928709828608",
+              "start": 3,
+              "username": "Lips_Creator777"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/6O9hkmdZ7l",
+              "end": 60,
+              "expanded_url": "https://x.com/Lips_Creator777/status/2111447443686715703/photo/1",
+              "media_key": "3_2111447436896149504",
+              "start": 37,
+              "url": "https://t.co/6O9hkmdZ7l"
+            },
+            {
+              "display_url": "pic.x.com/6O9hkmdZ7l",
+              "end": 60,
+              "expanded_url": "https://x.com/Lips_Creator777/status/2111447443686715703/photo/1",
+              "media_key": "3_2111447436883632128",
+              "start": 37,
+              "url": "https://t.co/6O9hkmdZ7l"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111684547658326232",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2111447436896149504"
+          },
+          {
+            "media_key": "3_2111447436883632128"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 365
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111447443686715703",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Lips_Creator777: 温暖差の激しすぎる霊夢ちゃん… https://t.co/6O9hkmdZ7l"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111447436896149504",
+            "3_2111447436883632128"
+          ]
+        },
+        "author_id": "2059248928709828608",
+        "conversation_id": "2111447443686715703",
+        "created_at": "2026-10-17T13:21:14.000Z",
+        "display_text_range": [
+          0,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T14:21:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111447443686715703"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/6O9hkmdZ7l",
+              "end": 39,
+              "expanded_url": "https://x.com/Lips_Creator777/status/2111447443686715703/photo/1",
+              "media_key": "3_2111447436896149504",
+              "start": 16,
+              "url": "https://t.co/6O9hkmdZ7l"
+            },
+            {
+              "display_url": "pic.x.com/6O9hkmdZ7l",
+              "end": 39,
+              "expanded_url": "https://x.com/Lips_Creator777/status/2111447443686715703/photo/1",
+              "media_key": "3_2111447436883632128",
+              "start": 16,
+              "url": "https://t.co/6O9hkmdZ7l"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111447443686715703",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2111447436896149504"
+          },
+          {
+            "media_key": "3_2111447436883632128"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 427,
+          "impression_count": 28560,
+          "like_count": 4394,
+          "quote_count": 4,
+          "reply_count": 6,
+          "retweet_count": 365
+        },
+        "reply_settings": "everyone",
+        "text": "温暖差の激しすぎる霊夢ちゃん… https://t.co/6O9hkmdZ7l"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-16T01:54:11.000Z",
+        "description": "🇭🇰🇯🇵/中文、廣東話、日本語、Eng/坐标广州/ENTJ/友跨🤗/💊四年药圈老资历/ASD/享受的体验：去抑制，焦虑解除，动力增强，解离，三高的幻，pr样、阿片样欣快/音游爱好者/maimai/ボカロ/ACG/超绝超赞喜欢生物化学and药理/互fo\nいぬ酱.疑？:@NanoCatfish",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 145,
+                "start": 133,
+                "username": "NanoCatfish"
+              }
+            ]
+          }
+        },
+        "id": "1592697440343162880",
+        "is_identity_verified": false,
+        "location": "九龍城寨廟街叉燒檔閣樓地鋪",
+        "most_recent_tweet_id": "2111684547658326232",
+        "name": "蛍_ヨホタル",
+        "pinned_tweet_id": "1928846227791294534",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1592697440343162880/1786898085",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1926727434595942400/rPrc1BdV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 255,
+          "following_count": 210,
+          "like_count": 1370,
+          "listed_count": 0,
+          "media_count": 136,
+          "tweet_count": 1213
+        },
+        "url": "",
+        "username": "akenohotaru",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-26T12:25:06.000Z",
+        "description": "𝐈𝐥𝐥𝐮𝐬𝐭𝐫𝐚𝐭𝐨𝐫｜ファンタジーなものが好き。\n個人様、企業様どちらのご依頼も募集中です.ᐟ.ᐟDMか下記のメールからお気軽にどうぞ〜🌿.∘\n【Creator.22.Lips@gmail.com】",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "skeb.jp/@Lips_Creator7…",
+                "end": 23,
+                "expanded_url": "https://skeb.jp/@Lips_Creator777",
+                "start": 0,
+                "url": "https://t.co/lmDuQ96Jbz"
+              }
+            ]
+          }
+        },
+        "id": "2059248928709828608",
+        "is_identity_verified": false,
+        "location": "フリーランスᝰ✍🏻",
+        "most_recent_tweet_id": "2111603436122976685",
+        "name": "🐰Lips🌙·̩͙",
+        "pinned_tweet_id": "2109525715393958015",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2059248928709828608/1792225674",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111374657811251200/z6WAOOQz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5787,
+          "following_count": 59,
+          "like_count": 1552,
+          "listed_count": 32,
+          "media_count": 103,
+          "tweet_count": 748
+        },
+        "url": "https://t.co/lmDuQ96Jbz",
+        "username": "Lips_Creator777",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

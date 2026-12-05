@@ -1,0 +1,617 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2118139385245745152"
+      ],
+      "media_source_tweet_id": [
+        "2118139395534467247"
+      ]
+    },
+    "author_id": "1592697440343162880",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "839544337360801792",
+          "name": "Esports"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Gaming",
+          "id": "847527650667094017",
+          "name": "Gaming"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1222582498145656832",
+          "name": "Gen.G"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1272667111932878848",
+          "name": "Esports teams"
+        }
+      },
+      {
+        "domain": {
+          "description": "An electronic sports team like Optic Gaming",
+          "id": "137",
+          "name": "Esports Team"
+        },
+        "entity": {
+          "id": "1222582498145656832",
+          "name": "Gen.G"
+        }
+      }
+    ],
+    "conversation_id": "2118390650001555562",
+    "created_at": "2026-11-05T17:11:03.000Z",
+    "display_text_range": [
+      0,
+      122
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T18:11:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118390650001555562"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "884962539963940865",
+          "start": 3,
+          "username": "GenG"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/IEcbJR1tBn",
+          "end": 122,
+          "expanded_url": "https://x.com/GenG/status/2118139395534467247/photo/1",
+          "media_key": "3_2118139385245745152",
+          "start": 99,
+          "url": "https://t.co/IEcbJR1tBn"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118390650001555562",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "3_2118139385245745152"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 696
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118139395534467247",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @GenG: [𝗠𝗮𝘁𝗰𝗵 𝗥𝗲𝘀𝘂𝗹𝘁] 𝗪𝗼𝗿𝗹𝗱𝘀 𝟮𝟬𝟮𝟲 𝗤𝘂𝗮𝗿𝘁𝗲𝗿𝗳𝗶𝗻𝗮𝗹𝘀\n\nSee you in the semifinals!\n\nGEN 3️⃣ - 0️⃣ LYON https://t.co/IEcbJR1tBn"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1350,
+        "media_key": "3_2118139385245745152",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWUkjGpWQAATx6Q.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118139385245745152"
+          ],
+          "media_source_tweet_id": [
+            "2118139395534467247"
+          ]
+        },
+        "author_id": "1592697440343162880",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839544337360801792",
+              "name": "Esports"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1222582498145656832",
+              "name": "Gen.G"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1272667111932878848",
+              "name": "Esports teams"
+            }
+          },
+          {
+            "domain": {
+              "description": "An electronic sports team like Optic Gaming",
+              "id": "137",
+              "name": "Esports Team"
+            },
+            "entity": {
+              "id": "1222582498145656832",
+              "name": "Gen.G"
+            }
+          }
+        ],
+        "conversation_id": "2118390650001555562",
+        "created_at": "2026-11-05T17:11:03.000Z",
+        "display_text_range": [
+          0,
+          122
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T18:11:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118390650001555562"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "884962539963940865",
+              "start": 3,
+              "username": "GenG"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/IEcbJR1tBn",
+              "end": 122,
+              "expanded_url": "https://x.com/GenG/status/2118139395534467247/photo/1",
+              "media_key": "3_2118139385245745152",
+              "start": 99,
+              "url": "https://t.co/IEcbJR1tBn"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118390650001555562",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2118139385245745152"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 696
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118139395534467247",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @GenG: [𝗠𝗮𝘁𝗰𝗵 𝗥𝗲𝘀𝘂𝗹𝘁] 𝗪𝗼𝗿𝗹𝗱𝘀 𝟮𝟬𝟮𝟲 𝗤𝘂𝗮𝗿𝘁𝗲𝗿𝗳𝗶𝗻𝗮𝗹𝘀\n\nSee you in the semifinals!\n\nGEN 3️⃣ - 0️⃣ LYON https://t.co/IEcbJR1tBn"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118139385245745152"
+          ]
+        },
+        "author_id": "884962539963940865",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level entities that describe a Brands industry",
+              "id": "45",
+              "name": "Brand Vertical"
+            },
+            "entity": {
+              "id": "781974597310615553",
+              "name": "Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974597218340864",
+              "name": "Video Games - Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the entire League of Legends universe.\n\t\nNOTE: Following the release of Arcane, Video Game (domain 71) annotations were halted on 12/3/2021.",
+              "id": "10047023523",
+              "name": "League of Legends"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the entire League of Legends universe.\n\t\nNOTE: Following the release of Arcane, Video Game (domain 71) annotations were halted on 12/3/2021.",
+              "id": "10047023523",
+              "name": "League of Legends"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the entire League of Legends universe.\n\t\nNOTE: Following the release of Arcane, Video Game (domain 71) annotations were halted on 12/3/2021.",
+              "id": "10047023523",
+              "name": "League of Legends"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the entire League of Legends universe.\n\t\nNOTE: Following the release of Arcane, Video Game (domain 71) annotations were halted on 12/3/2021.",
+              "id": "10047023523",
+              "name": "League of Legends"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839544337360801792",
+              "name": "Esports"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1222582498145656832",
+              "name": "Gen.G"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1272667111932878848",
+              "name": "Esports teams"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1272667416061861888",
+              "name": "Esports leagues"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1394789549163782147",
+              "name": "League of Legends World Championship"
+            }
+          },
+          {
+            "domain": {
+              "description": "An electronic sports team like Optic Gaming",
+              "id": "137",
+              "name": "Esports Team"
+            },
+            "entity": {
+              "id": "1222582498145656832",
+              "name": "Gen.G"
+            }
+          }
+        ],
+        "conversation_id": "2118139395534467247",
+        "created_at": "2026-11-05T00:32:39.000Z",
+        "display_text_range": [
+          0,
+          88
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T01:32:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118139395534467247"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/IEcbJR1tBn",
+              "end": 112,
+              "expanded_url": "https://x.com/GenG/status/2118139395534467247/photo/1",
+              "media_key": "3_2118139385245745152",
+              "start": 89,
+              "url": "https://t.co/IEcbJR1tBn"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118139395534467247",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2118139385245745152"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 37,
+          "impression_count": 71188,
+          "like_count": 3219,
+          "quote_count": 162,
+          "reply_count": 47,
+          "retweet_count": 696
+        },
+        "reply_settings": "everyone",
+        "text": "[𝗠𝗮𝘁𝗰𝗵 𝗥𝗲𝘀𝘂𝗹𝘁] 𝗪𝗼𝗿𝗹𝗱𝘀 𝟮𝟬𝟮𝟲 𝗤𝘂𝗮𝗿𝘁𝗲𝗿𝗳𝗶𝗻𝗮𝗹𝘀\n\nSee you in the semifinals!\n\nGEN 3️⃣ - 0️⃣ LYON https://t.co/IEcbJR1tBn"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-16T01:54:11.000Z",
+        "description": "只是个人的小垃圾站/中文、廣東話、日本語、Eng/坐标广州/ENTJ/友跨🤗/💊四年药圈老资历/神农尝百草在世/ASD/enjoy：去抑制、微躁狂、动力增强，解离，三高的幻，生理及心理欣快/音游爱好者/maimai/J-POP、ボカロ、Hardcore、ACG/喜欢研究生物化学药理/互fo",
+        "id": "1592697440343162880",
+        "is_identity_verified": false,
+        "location": "九龍城寨廟街叉燒檔閣樓地鋪",
+        "most_recent_tweet_id": "2118390650001555562",
+        "name": "蛍_ヨホタル",
+        "pinned_tweet_id": "1928846227791294534",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1592697440343162880/1786898085",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1926727434595942400/rPrc1BdV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 264,
+          "following_count": 226,
+          "like_count": 1554,
+          "listed_count": 0,
+          "media_count": 167,
+          "tweet_count": 1362
+        },
+        "url": "",
+        "username": "akenohotaru",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-07-12T02:28:06.000Z",
+        "description": "Official English X for Gen.G | @geng_gold @GenG_KR @GenG_Citadel @GenG_Riftbound #TIGERNATION #GENG",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 93,
+                "start": 81,
+                "tag": "TIGERNATION"
+              },
+              {
+                "end": 99,
+                "start": 94,
+                "tag": "GENG"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 41,
+                "start": 31,
+                "username": "geng_gold"
+              },
+              {
+                "end": 50,
+                "start": 42,
+                "username": "GenG_KR"
+              },
+              {
+                "end": 64,
+                "start": 51,
+                "username": "GenG_Citadel"
+              },
+              {
+                "end": 80,
+                "start": 65,
+                "username": "GenG_Riftbound"
+              }
+            ]
+          }
+        },
+        "id": "884962539963940865",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118381476630745110",
+        "name": "Gen.G Esports",
+        "pinned_tweet_id": "2113770403034530117",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/884962539963940865/1790053045",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102260954574831616/hlNLIBNQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 224984,
+          "following_count": 520,
+          "like_count": 15055,
+          "listed_count": 660,
+          "media_count": 9451,
+          "tweet_count": 22371
+        },
+        "url": "",
+        "username": "GenG",
+        "verified": true,
+        "verified_type": "business"
+      }
+    ]
+  }
+}

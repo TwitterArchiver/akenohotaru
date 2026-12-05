@@ -1,0 +1,258 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1592697440343162880",
+    "conversation_id": "2108145021568594386",
+    "created_at": "2026-10-08T11:23:24.000Z",
+    "display_text_range": [
+      13,
+      31
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-08T12:23:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108156300156981423"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1794299107701604352",
+          "start": 0,
+          "username": "Hoshiori233"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108156300156981423",
+    "in_reply_to_user_id": "1794299107701604352",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108145021568594386",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Hoshiori233 不会，体感挺舒服的，也许长期吃会变胖"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1194,
+        "media_key": "3_2108144995773661184",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUGitEgbQAAo6CA.jpg",
+        "width": 1832
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1592697440343162880",
+        "conversation_id": "2108145021568594386",
+        "created_at": "2026-10-08T11:23:24.000Z",
+        "display_text_range": [
+          13,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T12:23:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108156300156981423"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1794299107701604352",
+              "start": 0,
+              "username": "Hoshiori233"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108156300156981423",
+        "in_reply_to_user_id": "1794299107701604352",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108145021568594386",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Hoshiori233 不会，体感挺舒服的，也许长期吃会变胖"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108144995773661184"
+          ]
+        },
+        "author_id": "1794299107701604352",
+        "conversation_id": "2108145021568594386",
+        "created_at": "2026-10-08T10:38:35.000Z",
+        "display_text_range": [
+          0,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T11:38:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108145021568594386"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/AfTo25zAl9",
+              "end": 45,
+              "expanded_url": "https://x.com/Klop2333/status/2108145021568594386/photo/1",
+              "media_key": "3_2108144995773661184",
+              "start": 22,
+              "url": "https://t.co/AfTo25zAl9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108145021568594386",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2108144995773661184"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 48,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我也要吃碳酸锂吗\n这玩意是不是副作用很恐怖 https://t.co/AfTo25zAl9"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-16T01:54:11.000Z",
+        "description": "🇭🇰🇯🇵/中文、廣東話、日本語、Eng/坐标广州/ENTJ/友跨🤗/💊四年药圈老资历/免费提供药物咨询/在戒阿片/ASD/享受的体验：去抑制，焦虑解除，动力增强，解离，三高的幻，pr样、阿片样欣快/音游爱好者/maimai/ボカロ/ACG/超绝超赞喜欢生物化学and药理/互fo\nいぬ酱.疑？:@NanoCatfish",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 159,
+                "start": 147,
+                "username": "NanoCatfish"
+              }
+            ]
+          }
+        },
+        "id": "1592697440343162880",
+        "is_identity_verified": false,
+        "location": "九龍城寨廟街叉燒檔閣樓地鋪",
+        "most_recent_tweet_id": "2108156300156981423",
+        "name": "蛍_ヨホタル",
+        "pinned_tweet_id": "1928846227791294534",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1592697440343162880/1786898085",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1926727434595942400/rPrc1BdV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 258,
+          "following_count": 208,
+          "like_count": 1269,
+          "listed_count": 0,
+          "media_count": 122,
+          "tweet_count": 1154
+        },
+        "url": "",
+        "username": "akenohotaru",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-05-25T09:27:09.000Z",
+        "description": "Mtx HRT 生产日期 2009.05.13\nMinecraft Galgame 三角洲 异环 IT\n非常喜欢涩涩\n广州 焦虑抑郁/性别不清 堕落中 实名上网\n主人 @hhh84672361",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 96,
+                "start": 84,
+                "username": "hhh84672361"
+              }
+            ]
+          }
+        },
+        "id": "1794299107701604352",
+        "is_identity_verified": false,
+        "location": "你心里",
+        "most_recent_tweet_id": "2108156166853255397",
+        "name": "星織",
+        "pinned_tweet_id": "2108156166853255397",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1794299107701604352/1783590672",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107789908257701888/wM3f4mUm_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 175,
+          "following_count": 316,
+          "like_count": 4943,
+          "listed_count": 0,
+          "media_count": 77,
+          "tweet_count": 459
+        },
+        "url": "",
+        "username": "Hoshiori233",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

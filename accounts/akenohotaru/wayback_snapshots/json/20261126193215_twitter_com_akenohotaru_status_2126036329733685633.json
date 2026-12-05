@@ -1,0 +1,232 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1592697440343162880",
+    "conversation_id": "2125899087069446294",
+    "created_at": "2026-11-26T19:32:15.000Z",
+    "display_text_range": [
+      10,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-26T20:32:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126036329733685633"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1970348095394455556",
+          "start": 0,
+          "username": "youbuse1"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126036329733685633",
+    "in_reply_to_user_id": "1970348095394455556",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126029585347461362",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@youbuse1 我的天？！"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1592697440343162880",
+        "conversation_id": "2125899087069446294",
+        "created_at": "2026-11-26T19:32:15.000Z",
+        "display_text_range": [
+          10,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T20:32:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126036329733685633"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1970348095394455556",
+              "start": 0,
+              "username": "youbuse1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126036329733685633",
+        "in_reply_to_user_id": "1970348095394455556",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126029585347461362",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@youbuse1 我的天？！"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1970348095394455556",
+        "conversation_id": "2125899087069446294",
+        "created_at": "2026-11-26T19:05:27.000Z",
+        "display_text_range": [
+          13,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T20:05:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126029585347461362"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1592697440343162880",
+              "start": 0,
+              "username": "akenohotaru"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126029585347461362",
+        "in_reply_to_user_id": "1592697440343162880",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125899087069446294",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@akenohotaru 我做梦做到医生给我打这玩意儿了😋"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-16T01:54:11.000Z",
+        "description": "只是个人的小垃圾站/中文、廣東話、日本語、Eng/坐标广州/ENTJ/友跨🤗/💊四年药圈老资历/神农尝百草在世/ASD/enjoy：去抑制、微躁狂、动力增强，解离，三高的幻，生理及心理欣快/音游爱好者/maimai/J-POP、ボカロ、Hardcore、ACG/喜欢研究生物化学药理/互fo",
+        "id": "1592697440343162880",
+        "is_identity_verified": false,
+        "location": "九龍城寨廟街叉燒檔閣樓地鋪",
+        "most_recent_tweet_id": "2126036329733685633",
+        "name": "蛍_ヨホタル ⑧⑨⑥④",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1592697440343162880/1794764135",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125951488270958592/dD4o0Y-2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 283,
+          "following_count": 242,
+          "like_count": 1604,
+          "listed_count": 0,
+          "media_count": 178,
+          "tweet_count": 1401
+        },
+        "url": "",
+        "username": "akenohotaru",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-09-23T04:43:04.000Z",
+        "description": "tg:https://t.co/MNmOgIviYi\npr:1.7/g\niso:46/t\n薬物乱用の経験があります。2008年生まれの男子高校生です。アスペルガー症候群の傾向もあります。友達を探しています。気軽に話しかけてくれると嬉しいです。",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/IncSupOutreach",
+                "end": 26,
+                "expanded_url": "https://t.me/IncSupOutreach",
+                "start": 3,
+                "url": "https://t.co/MNmOgIviYi"
+              }
+            ]
+          }
+        },
+        "id": "1970348095394455556",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126030888974823739",
+        "name": "youbuse",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2091248145133170688/zDScAkYI_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 14,
+          "following_count": 32,
+          "like_count": 1631,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 66
+        },
+        "url": "",
+        "username": "youbuse1",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

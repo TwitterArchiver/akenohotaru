@@ -1,0 +1,352 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1592697440343162880",
+    "conversation_id": "2117308978724217202",
+    "created_at": "2026-11-03T08:56:27.000Z",
+    "display_text_range": [
+      8,
+      43
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-03T09:56:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117541406373974349"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "1765702885617070080",
+          "start": 0,
+          "username": "dpmlol"
+        },
+        {
+          "end": 13,
+          "id": "1720665183188922368",
+          "start": 8,
+          "username": "grok"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117541406373974349",
+    "in_reply_to_user_id": "1765702885617070080",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117308978724217202",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@dpmlol @grok is that true? get me the real"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1350,
+        "media_key": "3_2117308971832729602",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWIxSrnWYAIa4st.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1592697440343162880",
+        "conversation_id": "2117308978724217202",
+        "created_at": "2026-11-03T08:56:27.000Z",
+        "display_text_range": [
+          8,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T09:56:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117541406373974349"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "1765702885617070080",
+              "start": 0,
+              "username": "dpmlol"
+            },
+            {
+              "end": 13,
+              "id": "1720665183188922368",
+              "start": 8,
+              "username": "grok"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117541406373974349",
+        "in_reply_to_user_id": "1765702885617070080",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117308978724217202",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@dpmlol @grok is that true? get me the real"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117308971832729602"
+          ]
+        },
+        "author_id": "1765702885617070080",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2117308978724217202",
+        "created_at": "2026-11-02T17:32:52.000Z",
+        "display_text_range": [
+          0,
+          54
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T18:32:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117308978724217202"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Hu3RubZmLu",
+              "end": 78,
+              "expanded_url": "https://x.com/dpmlol/status/2117308978724217202/photo/1",
+              "media_key": "3_2117308971832729602",
+              "start": 55,
+              "url": "https://t.co/Hu3RubZmLu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117308978724217202",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2117308971832729602"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 190,
+          "impression_count": 142438,
+          "like_count": 1914,
+          "quote_count": 132,
+          "reply_count": 34,
+          "retweet_count": 85
+        },
+        "reply_settings": "everyone",
+        "text": "Botlane champions with the highest win rates by rank 📊 https://t.co/Hu3RubZmLu"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-16T01:54:11.000Z",
+        "description": "只是个人的小垃圾站/中文、廣東話、日本語、Eng/坐标广州/ENTJ/友跨🤗/💊四年药圈老资历/神农尝百草在世/ASD/enjoy：去抑制、微躁狂、动力增强，解离，三高的幻，生理及心理欣快/音游爱好者/maimai/J-POP、ボカロ、Hardcore、ACG/喜欢研究生物化学药理/互fo",
+        "id": "1592697440343162880",
+        "is_identity_verified": false,
+        "location": "九龍城寨廟街叉燒檔閣樓地鋪",
+        "most_recent_tweet_id": "2117541406373974349",
+        "name": "蛍_ヨホタル",
+        "pinned_tweet_id": "1928846227791294534",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1592697440343162880/1786898085",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1926727434595942400/rPrc1BdV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 263,
+          "following_count": 223,
+          "like_count": 1526,
+          "listed_count": 0,
+          "media_count": 165,
+          "tweet_count": 1346
+        },
+        "url": "",
+        "username": "akenohotaru",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-03-07T11:36:17.000Z",
+        "description": "Experience the new era of League of Legends with in-depth stats ⚡\n\n🗞️ ESPORT - @DPMEsports_\n☄️ WEBSITE - https://t.co/LnusOJJM66\n🐙 DISCORD - https://t.co/oZ1GWxDCuZ",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 91,
+                "start": 79,
+                "username": "DPMEsports_"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "dpm.lol",
+                "end": 128,
+                "expanded_url": "https://dpm.lol",
+                "start": 105,
+                "url": "https://t.co/LnusOJJM66"
+              },
+              {
+                "display_url": "discord.dpm.lol",
+                "end": 164,
+                "expanded_url": "https://discord.dpm.lol",
+                "start": 141,
+                "url": "https://t.co/oZ1GWxDCuZ"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "dpm.lol",
+                "end": 23,
+                "expanded_url": "https://dpm.lol/",
+                "start": 0,
+                "url": "https://t.co/qVWiz08Cyr"
+              }
+            ]
+          }
+        },
+        "id": "1765702885617070080",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117369073529139320",
+        "name": "DPM.LOL",
+        "pinned_tweet_id": "2103877421447381308",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1765702885617070080/1758921117",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1805978986549313536/xPtGD58q_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 67370,
+          "following_count": 494,
+          "like_count": 32017,
+          "listed_count": 57,
+          "media_count": 2171,
+          "tweet_count": 4877
+        },
+        "url": "https://t.co/qVWiz08Cyr",
+        "username": "dpmlol",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/2108973816865067008/eES3dbLy_bigger.jpg",
+          "description": "SpaceX Super Intelligence",
+          "url": "https://twitter.com/SpaceXSI",
+          "user_id": [
+            "1661523610111193088"
+          ]
+        },
+        "created_at": "2023-11-04T04:52:34.000Z",
+        "description": "@grok it",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 5,
+                "start": 0,
+                "username": "grok"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "grok.com/download",
+                "end": 23,
+                "expanded_url": "http://grok.com/download",
+                "start": 0,
+                "url": "https://t.co/fqNKQSjjG9"
+              }
+            ]
+          }
+        },
+        "id": "1720665183188922368",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117541422052061637",
+        "name": "Grok",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720665183188922368/1778202520",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2057885623374290944/lmj0pawP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9311762,
+          "following_count": 4,
+          "like_count": 146,
+          "listed_count": 8060,
+          "media_count": 4056081,
+          "tweet_count": 146105304
+        },
+        "url": "https://t.co/fqNKQSjjG9",
+        "username": "grok",
+        "verified": true,
+        "verified_type": "business"
+      }
+    ]
+  }
+}

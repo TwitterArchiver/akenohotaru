@@ -1,0 +1,195 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2111542369816571904"
+      ]
+    },
+    "author_id": "1592697440343162880",
+    "conversation_id": "2111542522157961600",
+    "created_at": "2026-10-17T19:39:02.000Z",
+    "display_text_range": [
+      0,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T20:39:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2111542522157961600"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/1R5R7jKPIs",
+          "end": 43,
+          "expanded_url": "https://x.com/akenohotaru/status/2111542522157961600/video/1",
+          "media_key": "13_2111542369816571904",
+          "start": 20,
+          "url": "https://t.co/1R5R7jKPIs"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111542522157961600",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "13_2111542369816571904"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "神威 6B 初完走 MAX COMBE https://t.co/1R5R7jKPIs"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 165419,
+        "height": 720,
+        "media_key": "13_2111542369816571904",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2111542369816571904/img/m-6xe5ndfCmGzOe3.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2111542369816571904/vid/avc1/432x270/2nYJ4TDcXE910EXB.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2111542369816571904/vid/avc1/576x360/pWqUwXFJWjSxlXHv.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2111542369816571904/vid/avc1/1152x720/2tk2-nZvXw1D4-OY.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2111542369816571904/pl/e6iK0vFpscl7_x6s.m3u8"
+          }
+        ],
+        "width": 1152
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2111542369816571904"
+          ]
+        },
+        "author_id": "1592697440343162880",
+        "conversation_id": "2111542522157961600",
+        "created_at": "2026-10-17T19:39:02.000Z",
+        "display_text_range": [
+          0,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T20:39:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111542522157961600"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/1R5R7jKPIs",
+              "end": 43,
+              "expanded_url": "https://x.com/akenohotaru/status/2111542522157961600/video/1",
+              "media_key": "13_2111542369816571904",
+              "start": 20,
+              "url": "https://t.co/1R5R7jKPIs"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111542522157961600",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2111542369816571904"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "神威 6B 初完走 MAX COMBE https://t.co/1R5R7jKPIs"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-16T01:54:11.000Z",
+        "description": "🇭🇰🇯🇵/中文、廣東話、日本語、Eng/坐标广州/ENTJ/友跨🤗/💊四年药圈老资历/ASD/享受的体验：去抑制，焦虑解除，动力增强，解离，三高的幻，pr样、阿片样欣快/音游爱好者/maimai/ボカロ/ACG/超绝超赞喜欢生物化学and药理/互fo\nいぬ酱.疑？:@NanoCatfish",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 145,
+                "start": 133,
+                "username": "NanoCatfish"
+              }
+            ]
+          }
+        },
+        "id": "1592697440343162880",
+        "is_identity_verified": false,
+        "location": "九龍城寨廟街叉燒檔閣樓地鋪",
+        "most_recent_tweet_id": "2111542522157961600",
+        "name": "蛍_ヨホタル",
+        "pinned_tweet_id": "1928846227791294534",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1592697440343162880/1786898085",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1926727434595942400/rPrc1BdV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 256,
+          "following_count": 211,
+          "like_count": 1361,
+          "listed_count": 0,
+          "media_count": 136,
+          "tweet_count": 1210
+        },
+        "url": "",
+        "username": "akenohotaru",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

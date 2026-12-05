@@ -1,0 +1,280 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2117302660697317376"
+      ],
+      "media_source_tweet_id": [
+        "2117302668838482225"
+      ]
+    },
+    "author_id": "1592697440343162880",
+    "conversation_id": "2117327238412882132",
+    "created_at": "2026-11-02T18:45:26.000Z",
+    "display_text_range": [
+      0,
+      135
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-02T19:45:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117327238412882132"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1794299107701604352",
+          "start": 3,
+          "username": "Hoshiori233"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/SC40PiTuRG",
+          "end": 135,
+          "expanded_url": "https://x.com/Hoshiori233/status/2117302668838482225/photo/1",
+          "media_key": "3_2117302660697317376",
+          "start": 112,
+          "url": "https://t.co/SC40PiTuRG"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117327238412882132",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2117302660697317376"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117302668838482225",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Hoshiori233: 不玩了抽掉吧 当 250fo 抽奖了\n其实我挺穷的没什么钱\n抽四个不分等次  20R\n关注+点赞+评论+转发参与\n应该不会抽奖贴不够人吧（）\nUTC+8 26/11/04 12:00 开奖 https://t.co/SC40PiTuRG"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2772,
+        "media_key": "3_2117302660697317376",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWIrjUzaYAABK_n.jpg",
+        "width": 1240
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117302660697317376"
+          ],
+          "media_source_tweet_id": [
+            "2117302668838482225"
+          ]
+        },
+        "author_id": "1592697440343162880",
+        "conversation_id": "2117327238412882132",
+        "created_at": "2026-11-02T18:45:26.000Z",
+        "display_text_range": [
+          0,
+          135
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T19:45:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117327238412882132"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1794299107701604352",
+              "start": 3,
+              "username": "Hoshiori233"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/SC40PiTuRG",
+              "end": 135,
+              "expanded_url": "https://x.com/Hoshiori233/status/2117302668838482225/photo/1",
+              "media_key": "3_2117302660697317376",
+              "start": 112,
+              "url": "https://t.co/SC40PiTuRG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117327238412882132",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2117302660697317376"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117302668838482225",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Hoshiori233: 不玩了抽掉吧 当 250fo 抽奖了\n其实我挺穷的没什么钱\n抽四个不分等次  20R\n关注+点赞+评论+转发参与\n应该不会抽奖贴不够人吧（）\nUTC+8 26/11/04 12:00 开奖 https://t.co/SC40PiTuRG"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117302660697317376"
+          ]
+        },
+        "author_id": "1794299107701604352",
+        "conversation_id": "2117302668838482225",
+        "created_at": "2026-11-02T17:07:48.000Z",
+        "display_text_range": [
+          0,
+          94
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T18:06:07.000Z",
+          "edits_remaining": 3,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117302243246620712",
+          "2117302477251100746",
+          "2117302668838482225"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/SC40PiTuRG",
+              "end": 118,
+              "expanded_url": "https://x.com/Hoshiori233/status/2117302668838482225/photo/1",
+              "media_key": "3_2117302660697317376",
+              "start": 95,
+              "url": "https://t.co/SC40PiTuRG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117302668838482225",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2117302660697317376"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 47,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 3
+        },
+        "reply_settings": "everyone",
+        "text": "不玩了抽掉吧 当 250fo 抽奖了\n其实我挺穷的没什么钱\n抽四个不分等次  20R\n关注+点赞+评论+转发参与\n应该不会抽奖贴不够人吧（）\nUTC+8 26/11/04 12:00 开奖 https://t.co/SC40PiTuRG"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-16T01:54:11.000Z",
+        "description": "只是个人的小垃圾站/中文、廣東話、日本語、Eng/坐标广州/ENTJ/友跨🤗/💊四年药圈老资历/神农尝百草在世/ASD/enjoy：去抑制、微躁狂、动力增强，解离，三高的幻，生理及心理欣快/音游爱好者/maimai/J-POP、ボカロ、Hardcore、ACG/喜欢研究生物化学药理/互fo",
+        "id": "1592697440343162880",
+        "is_identity_verified": false,
+        "location": "九龍城寨廟街叉燒檔閣樓地鋪",
+        "most_recent_tweet_id": "2117327238412882132",
+        "name": "蛍_ヨホタル",
+        "pinned_tweet_id": "1928846227791294534",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1592697440343162880/1786898085",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1926727434595942400/rPrc1BdV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 263,
+          "following_count": 223,
+          "like_count": 1526,
+          "listed_count": 0,
+          "media_count": 165,
+          "tweet_count": 1344
+        },
+        "url": "",
+        "username": "akenohotaru",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-05-25T09:27:09.000Z",
+        "description": "Hoshiori | 星織 Just a soft soul\nMtx HRT | Exists since 13.05.2009\nWriting code, chasing dreams.\nAlways happy to make friends!\nNo Sex No Lifeee",
+        "id": "1794299107701604352",
+        "is_identity_verified": false,
+        "location": "まだ夢の途中",
+        "most_recent_tweet_id": "2117302668838482225",
+        "name": "星織 🏳️‍⚧️",
+        "pinned_tweet_id": "2114428671520014369",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1794299107701604352/1783590672",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107789908257701888/wM3f4mUm_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 261,
+          "following_count": 327,
+          "like_count": 5131,
+          "listed_count": 0,
+          "media_count": 132,
+          "tweet_count": 604
+        },
+        "url": "",
+        "username": "Hoshiori233",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

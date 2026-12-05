@@ -1,0 +1,219 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1592697440343162880",
+    "conversation_id": "2126059545428730107",
+    "created_at": "2026-11-27T01:26:29.000Z",
+    "display_text_range": [
+      10,
+      58
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T02:26:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126125473583538294"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1855928543064231936",
+          "start": 0,
+          "username": "lanyemtf"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126125473583538294",
+    "in_reply_to_user_id": "1855928543064231936",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126112459677487399",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@lanyemtf 坐骨神经痛，騎車的時候摔倒了，沒有外傷，壓迫到神經了，伴有电击痛感，但不是持续的从盆骨延伸到小腿"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1592697440343162880",
+        "conversation_id": "2126059545428730107",
+        "created_at": "2026-11-27T01:26:29.000Z",
+        "display_text_range": [
+          10,
+          58
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T02:26:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126125473583538294"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1855928543064231936",
+              "start": 0,
+              "username": "lanyemtf"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126125473583538294",
+        "in_reply_to_user_id": "1855928543064231936",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126112459677487399",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@lanyemtf 坐骨神经痛，騎車的時候摔倒了，沒有外傷，壓迫到神經了，伴有电击痛感，但不是持续的从盆骨延伸到小腿"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1855928543064231936",
+        "conversation_id": "2126059545428730107",
+        "created_at": "2026-11-27T00:34:46.000Z",
+        "display_text_range": [
+          13,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T01:34:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126112459677487399"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1592697440343162880",
+              "start": 0,
+              "username": "akenohotaru"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126112459677487399",
+        "in_reply_to_user_id": "1592697440343162880",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 7,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126059545428730107",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@akenohotaru 怎么让医生信以为真开的教教（）"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-16T01:54:11.000Z",
+        "description": "只是个人的小垃圾站/中文、廣東話、日本語、Eng/坐标广州/ENTJ/友跨🤗/💊四年药圈老资历/神农尝百草在世/ASD/enjoy：去抑制、微躁狂、动力增强，解离，三高的幻，生理及心理欣快/音游爱好者/maimai/J-POP、ボカロ、Hardcore、ACG/喜欢研究生物化学药理/互fo",
+        "id": "1592697440343162880",
+        "is_identity_verified": false,
+        "location": "九龍城寨廟街叉燒檔閣樓地鋪",
+        "most_recent_tweet_id": "2126125473583538294",
+        "name": "蛍_ヨホタル ⑧⑨⑥④",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1592697440343162880/1794764135",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125951488270958592/dD4o0Y-2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 286,
+          "following_count": 242,
+          "like_count": 1605,
+          "listed_count": 0,
+          "media_count": 179,
+          "tweet_count": 1404
+        },
+        "url": "",
+        "username": "akenohotaru",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-11-11T11:00:30.000Z",
+        "description": "出厂:09|mtf|无含🍬证|重抑重双|割🔪|同类互fo|已出柜|家长党|数码爱好者|MC重度玩家|🚪:88CNY\n想要被雌二醇姐姐蹂躏喵~\n计算机/数码宅，啥都会点\n几把人生失望透顶",
+        "id": "1855928543064231936",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126112459677487399",
+        "name": "蓝烨喵喵喵🍥🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1855928543064231936/1773004378",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058481849861885952/8_6Fj95R_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 134,
+          "following_count": 200,
+          "like_count": 112,
+          "listed_count": 0,
+          "media_count": 22,
+          "tweet_count": 86
+        },
+        "url": "",
+        "username": "lanyemtf",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

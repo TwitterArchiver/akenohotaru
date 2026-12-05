@@ -1,0 +1,220 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2124693019630931968",
+        "3_2124693031727308800"
+      ]
+    },
+    "author_id": "1592697440343162880",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2124693047372099585",
+    "created_at": "2026-11-23T02:34:32.000Z",
+    "display_text_range": [
+      0,
+      11
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-23T03:34:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2124693047372099585"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/GFCbZLH7kU",
+          "end": 35,
+          "expanded_url": "https://x.com/akenohotaru/status/2124693047372099585/photo/1",
+          "media_key": "3_2124693019630931968",
+          "start": 12,
+          "url": "https://t.co/GFCbZLH7kU"
+        },
+        {
+          "display_url": "pic.x.com/GFCbZLH7kU",
+          "end": 35,
+          "expanded_url": "https://x.com/akenohotaru/status/2124693047372099585/photo/2",
+          "media_key": "3_2124693031727308800",
+          "start": 12,
+          "url": "https://t.co/GFCbZLH7kU"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124693047372099585",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2124693019630931968"
+      },
+      {
+        "media_key": "3_2124693031727308800"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "上11了....... https://t.co/GFCbZLH7kU"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2124693019630931968",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXxtC1PakAA68hZ.jpg",
+        "width": 3072
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2124693031727308800",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXxtDiTaoAAhf27.jpg",
+        "width": 3072
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124693019630931968",
+            "3_2124693031727308800"
+          ]
+        },
+        "author_id": "1592697440343162880",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2124693047372099585",
+        "created_at": "2026-11-23T02:34:32.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T03:34:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124693047372099585"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/GFCbZLH7kU",
+              "end": 35,
+              "expanded_url": "https://x.com/akenohotaru/status/2124693047372099585/photo/1",
+              "media_key": "3_2124693019630931968",
+              "start": 12,
+              "url": "https://t.co/GFCbZLH7kU"
+            },
+            {
+              "display_url": "pic.x.com/GFCbZLH7kU",
+              "end": 35,
+              "expanded_url": "https://x.com/akenohotaru/status/2124693047372099585/photo/2",
+              "media_key": "3_2124693031727308800",
+              "start": 12,
+              "url": "https://t.co/GFCbZLH7kU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124693047372099585",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2124693019630931968"
+          },
+          {
+            "media_key": "3_2124693031727308800"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "上11了....... https://t.co/GFCbZLH7kU"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-16T01:54:11.000Z",
+        "description": "只是个人的小垃圾站/中文、廣東話、日本語、Eng/坐标广州/ENTJ/友跨🤗/💊四年药圈老资历/神农尝百草在世/ASD/enjoy：去抑制、微躁狂、动力增强，解离，三高的幻，生理及心理欣快/音游爱好者/maimai/J-POP、ボカロ、Hardcore、ACG/喜欢研究生物化学药理/互fo",
+        "id": "1592697440343162880",
+        "is_identity_verified": false,
+        "location": "九龍城寨廟街叉燒檔閣樓地鋪",
+        "most_recent_tweet_id": "2124693047372099585",
+        "name": "蛍_ヨホタル",
+        "pinned_tweet_id": "2122020520086646963",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1592697440343162880/1794764135",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122021213828788224/nhc4TAit_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 278,
+          "following_count": 243,
+          "like_count": 1581,
+          "listed_count": 0,
+          "media_count": 174,
+          "tweet_count": 1380
+        },
+        "url": "",
+        "username": "akenohotaru",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

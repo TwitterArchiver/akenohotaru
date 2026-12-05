@@ -1,0 +1,504 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1592697440343162880",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Top level interests and hobbies groupings, like Food or Travel",
+          "id": "65",
+          "name": "Interests and Hobbies Vertical"
+        },
+        "entity": {
+          "id": "839543165002506240",
+          "name": "Anime"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "839543165002506240",
+          "name": "Anime"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1297951101136732160",
+          "name": "Animation & comics"
+        }
+      }
+    ],
+    "conversation_id": "2122671981736964567",
+    "created_at": "2026-11-17T12:43:32.000Z",
+    "display_text_range": [
+      0,
+      139
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-17T13:43:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122671981736964567"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 108,
+          "start": 98,
+          "tag": "MiniMaxH3"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1341457982903754755",
+          "start": 3,
+          "username": "SmallKino_"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122671981736964567",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2224
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122376340254908649",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @SmallKino_: Here's it is. 50 second version of Bad Apple! with anime coloring. All is done in #MiniMaxH3 . \nI'm not going to finish it…"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 56170,
+        "height": 800,
+        "media_key": "13_2122375618696228865",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2122375618696228865/img/XrUxLc0uNYdqpW1I.jpg",
+        "public_metrics": {
+          "view_count": 1571267
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122375618696228865/vid/avc1/920x720/zBXhAvVh-zmSnZRN.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122375618696228865/vid/avc1/1024x800/E6WZ1e_klIBDlR3m.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2122375618696228865/pl/Lyp2PQfTOEPpyr10.m3u8"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122375618696228865/vid/avc1/460x360/BsENGjwcECM6xA8u.mp4"
+          },
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122375618696228865/vid/avc1/344x270/5_lrKNtiIQpWPX5-.mp4"
+          }
+        ],
+        "width": 1024
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1592697440343162880",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "839543165002506240",
+              "name": "Anime"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839543165002506240",
+              "name": "Anime"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1297951101136732160",
+              "name": "Animation & comics"
+            }
+          }
+        ],
+        "conversation_id": "2122671981736964567",
+        "created_at": "2026-11-17T12:43:32.000Z",
+        "display_text_range": [
+          0,
+          139
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T13:43:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122671981736964567"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 108,
+              "start": 98,
+              "tag": "MiniMaxH3"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1341457982903754755",
+              "start": 3,
+              "username": "SmallKino_"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122671981736964567",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2224
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122376340254908649",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @SmallKino_: Here's it is. 50 second version of Bad Apple! with anime coloring. All is done in #MiniMaxH3 . \nI'm not going to finish it…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2122375618696228865"
+          ]
+        },
+        "author_id": "1341457982903754755",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "839543165002506240",
+              "name": "Anime"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1390782787301494785",
+              "name": "Touhou Project"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839543165002506240",
+              "name": "Anime"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1297951101136732160",
+              "name": "Animation & comics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1390782787301494785",
+              "name": "Touhou Project"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1403427158953922560",
+              "name": "Shooting games"
+            }
+          }
+        ],
+        "conversation_id": "2122376340254908649",
+        "created_at": "2026-11-16T17:08:46.000Z",
+        "display_text_range": [
+          0,
+          246
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T18:08:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122376340254908649"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 92,
+              "start": 82,
+              "tag": "MiniMaxH3"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/3M8a5rvBuN",
+              "end": 270,
+              "expanded_url": "https://x.com/SmallKino_/status/2122376340254908649/video/1",
+              "media_key": "13_2122375618696228865",
+              "start": 247,
+              "url": "https://t.co/3M8a5rvBuN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122376340254908649",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2122375618696228865"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 6884,
+          "impression_count": 3363056,
+          "like_count": 17224,
+          "quote_count": 872,
+          "reply_count": 163,
+          "retweet_count": 2226
+        },
+        "reply_settings": "everyone",
+        "text": "Here's it is. 50 second version of Bad Apple! with anime coloring. All is done in #MiniMaxH3 . \nI'm not going to finish it but it's a good example of what local Video Generators are capable of. I'm sure true Touhou fans will make use of this tech https://t.co/3M8a5rvBuN"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-16T01:54:11.000Z",
+        "description": "只是个人的小垃圾站/中文、廣東話、日本語、Eng/坐标广州/ENTJ/友跨🤗/💊四年药圈老资历/神农尝百草在世/ASD/enjoy：去抑制、微躁狂、动力增强，解离，三高的幻，生理及心理欣快/音游爱好者/maimai/J-POP、ボカロ、Hardcore、ACG/喜欢研究生物化学药理/互fo",
+        "id": "1592697440343162880",
+        "is_identity_verified": false,
+        "location": "九龍城寨廟街叉燒檔閣樓地鋪",
+        "most_recent_tweet_id": "2122671981736964567",
+        "name": "蛍_ヨホタル",
+        "pinned_tweet_id": "2122020520086646963",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1592697440343162880/1794764135",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122021213828788224/nhc4TAit_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 277,
+          "following_count": 238,
+          "like_count": 1573,
+          "listed_count": 0,
+          "media_count": 173,
+          "tweet_count": 1376
+        },
+        "url": "",
+        "username": "akenohotaru",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-12-22T18:58:48.000Z",
+        "description": "A digital artist. Also my Youtube channel\nhttps://t.co/Mt7feZvgNz",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "youtube.com/@smallkino_3422",
+                "end": 65,
+                "expanded_url": "https://www.youtube.com/@smallkino_3422",
+                "start": 42,
+                "url": "https://t.co/Mt7feZvgNz"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "smaragdus11.artstation.com",
+                "end": 23,
+                "expanded_url": "https://smaragdus11.artstation.com/",
+                "start": 0,
+                "url": "https://t.co/Pb0vnhs4zU"
+              }
+            ]
+          }
+        },
+        "id": "1341457982903754755",
+        "is_identity_verified": false,
+        "location": "Slovakia",
+        "most_recent_tweet_id": "2122622107938885664",
+        "name": "SmallKino",
+        "pinned_tweet_id": "1644070611721895936",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1341457982903754755/1622091365",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1617513958604439555/RhqBJfiE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3882,
+          "following_count": 670,
+          "like_count": 3258,
+          "listed_count": 25,
+          "media_count": 722,
+          "tweet_count": 935
+        },
+        "url": "https://t.co/Pb0vnhs4zU",
+        "username": "SmallKino_",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

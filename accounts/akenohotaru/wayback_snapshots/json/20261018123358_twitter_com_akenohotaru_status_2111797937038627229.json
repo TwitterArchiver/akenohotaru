@@ -1,0 +1,259 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1592697440343162880",
+    "conversation_id": "2111797937038627229",
+    "created_at": "2026-10-18T12:33:58.000Z",
+    "display_text_range": [
+      0,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-18T13:33:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2111797937038627229"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Chikyuugi123/s…",
+          "end": 40,
+          "expanded_url": "https://twitter.com/Chikyuugi123/status/2111443611036320109",
+          "start": 17,
+          "url": "https://t.co/bcnvG8bYf1"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111797937038627229",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111443611036320109",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "以防你忘了，请给我多推送芙兰朵露 https://t.co/bcnvG8bYf1"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1856,
+        "media_key": "3_2111431603566317568",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU1P20oakAAxVCs.jpg",
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1592697440343162880",
+        "conversation_id": "2111797937038627229",
+        "created_at": "2026-10-18T12:33:58.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T13:33:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111797937038627229"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Chikyuugi123/s…",
+              "end": 40,
+              "expanded_url": "https://twitter.com/Chikyuugi123/status/2111443611036320109",
+              "start": 17,
+              "url": "https://t.co/bcnvG8bYf1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111797937038627229",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111443611036320109",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "以防你忘了，请给我多推送芙兰朵露 https://t.co/bcnvG8bYf1"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111431603566317568"
+          ]
+        },
+        "author_id": "1834237719960322052",
+        "conversation_id": "2111443611036320109",
+        "created_at": "2026-10-17T13:06:00.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T14:06:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111443611036320109"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/u1iBvzqbeE",
+              "end": 30,
+              "expanded_url": "https://x.com/Chikyuugi123/status/2111443611036320109/photo/1",
+              "media_key": "3_2111431603566317568",
+              "start": 7,
+              "url": "https://t.co/u1iBvzqbeE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111443611036320109",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2111431603566317568"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 220,
+          "impression_count": 10167,
+          "like_count": 2056,
+          "quote_count": 2,
+          "reply_count": 2,
+          "retweet_count": 96
+        },
+        "reply_settings": "everyone",
+        "text": "フランドール https://t.co/u1iBvzqbeE"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-16T01:54:11.000Z",
+        "description": "🇭🇰🇯🇵/中文、廣東話、日本語、Eng/坐标广州/ENTJ/友跨🤗/💊四年药圈老资历/ASD/享受的体验：去抑制，焦虑解除，动力增强，解离，三高的幻，pr样、阿片样欣快/音游爱好者/maimai/ボカロ/ACG/超绝超赞喜欢生物化学and药理/互fo\nいぬ酱.疑？:@NanoCatfish",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 145,
+                "start": 133,
+                "username": "NanoCatfish"
+              }
+            ]
+          }
+        },
+        "id": "1592697440343162880",
+        "is_identity_verified": false,
+        "location": "九龍城寨廟街叉燒檔閣樓地鋪",
+        "most_recent_tweet_id": "2111797937038627229",
+        "name": "蛍_ヨホタル",
+        "pinned_tweet_id": "1928846227791294534",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1592697440343162880/1786898085",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1926727434595942400/rPrc1BdV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 256,
+          "following_count": 211,
+          "like_count": 1381,
+          "listed_count": 0,
+          "media_count": 136,
+          "tweet_count": 1217
+        },
+        "url": "",
+        "username": "akenohotaru",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-09-12T14:29:04.000Z",
+        "description": "NovelAI｜AIイラスト\nしばらく東方のフランドール多めです。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "pixiv.net/users/110064795",
+                "end": 23,
+                "expanded_url": "http://pixiv.net/users/110064795",
+                "start": 0,
+                "url": "https://t.co/gos3xlYkEL"
+              }
+            ]
+          }
+        },
+        "id": "1834237719960322052",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111790145389441322",
+        "name": "地球儀_えーあい",
+        "pinned_tweet_id": "2106044953436762596",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1834237719960322052/1789793247",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101162460602650624/IHEMMPU-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3143,
+          "following_count": 584,
+          "like_count": 5325,
+          "listed_count": 13,
+          "media_count": 155,
+          "tweet_count": 216
+        },
+        "url": "https://t.co/gos3xlYkEL",
+        "username": "Chikyuugi123",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

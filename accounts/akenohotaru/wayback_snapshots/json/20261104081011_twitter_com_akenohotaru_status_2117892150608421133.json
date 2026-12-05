@@ -1,0 +1,401 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1592697440343162880",
+    "conversation_id": "2117892150608421133",
+    "created_at": "2026-11-04T08:10:11.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-04T09:10:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117892150608421133"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1758123387728363520",
+          "start": 3,
+          "username": "IndoKnight219"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117892150608421133",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 559
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117616810543685860",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @IndoKnight219: It's actually hilarious that this whole thing happened because someone managed to hacked maimai and added this salt char…"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 32831,
+        "height": 850,
+        "media_key": "13_2117616782215364608",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2117616782215364608/img/-n6_M_MvNZSUhmqt.jpg",
+        "public_metrics": {
+          "view_count": 325137
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117616782215364608/vid/avc1/320x568/ZF-3qJyEKOQMyVnc.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117616782215364608/vid/avc1/478x850/TF3JvRHOjwJP_SUY.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2117616782215364608/pl/S3bMhHm1_P_ti4aU.m3u8?v=cfc"
+          }
+        ],
+        "width": 478
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1592697440343162880",
+        "conversation_id": "2117892150608421133",
+        "created_at": "2026-11-04T08:10:11.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T09:10:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117892150608421133"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1758123387728363520",
+              "start": 3,
+              "username": "IndoKnight219"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117892150608421133",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 559
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117616810543685860",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @IndoKnight219: It's actually hilarious that this whole thing happened because someone managed to hacked maimai and added this salt char…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2117616782215364608"
+          ]
+        },
+        "author_id": "1758123387728363520",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Computer programming",
+              "id": "848921413196984320",
+              "name": "Computer programming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A Video Game Publisher like 'Activision'",
+              "id": "78",
+              "name": "Video Game Publisher"
+            },
+            "entity": {
+              "description": "Sega",
+              "id": "943877135894056966",
+              "name": "Sega"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Computer programming",
+              "id": "848921413196984320",
+              "name": "Computer programming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Sega",
+              "id": "943877135894056966",
+              "name": "Sega"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Video Game Publisher",
+              "id": "1070028312276127746",
+              "name": "Game development"
+            }
+          }
+        ],
+        "conversation_id": "2117616810543685860",
+        "created_at": "2026-11-03T13:56:05.000Z",
+        "display_text_range": [
+          0,
+          280
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T14:56:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117616810543685860"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ire1G74BoD",
+              "end": 304,
+              "expanded_url": "https://x.com/IndoKnight219/status/2117616810543685860/video/1",
+              "media_key": "13_2117616782215364608",
+              "start": 281,
+              "url": "https://t.co/ire1G74BoD"
+            },
+            {
+              "display_url": "x.com/allnet_info/st…",
+              "end": 328,
+              "expanded_url": "https://twitter.com/allnet_info/status/2117229352522035544",
+              "start": 305,
+              "url": "https://t.co/exRVvKc4tK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117616810543685860",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2117616782215364608"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4894,
+          "impression_count": 448897,
+          "like_count": 10122,
+          "quote_count": 66,
+          "reply_count": 51,
+          "retweet_count": 559
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117229352522035544",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "It's actually hilarious that this whole thing happened because someone managed to hacked maimai and added this salt chart to the cab. \n\nAnd also the fact that the SEGA IT teams probably never update their php since 2019 and they need to rewrite 60% of the code because of the leak https://t.co/ire1G74BoD https://t.co/exRVvKc4tK"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-16T01:54:11.000Z",
+        "description": "只是个人的小垃圾站/中文、廣東話、日本語、Eng/坐标广州/ENTJ/友跨🤗/💊四年药圈老资历/神农尝百草在世/ASD/enjoy：去抑制、微躁狂、动力增强，解离，三高的幻，生理及心理欣快/音游爱好者/maimai/J-POP、ボカロ、Hardcore、ACG/喜欢研究生物化学药理/互fo",
+        "id": "1592697440343162880",
+        "is_identity_verified": false,
+        "location": "九龍城寨廟街叉燒檔閣樓地鋪",
+        "most_recent_tweet_id": "2117892150608421133",
+        "name": "蛍_ヨホタル",
+        "pinned_tweet_id": "1928846227791294534",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1592697440343162880/1786898085",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1926727434595942400/rPrc1BdV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 266,
+          "following_count": 226,
+          "like_count": 1537,
+          "listed_count": 0,
+          "media_count": 167,
+          "tweet_count": 1358
+        },
+        "url": "",
+        "username": "akenohotaru",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-02-15T13:38:28.000Z",
+        "description": "alt account | 🇮🇩🇯🇵🇺🇸🇵🇸 | Formerly : @IndoKnight21 | Alt : @IndoKnight3rd | Priv : @PrivKnight | PFP by : @BaROQUE_EGO",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 49,
+                "start": 36,
+                "username": "IndoKnight21"
+              },
+              {
+                "end": 72,
+                "start": 58,
+                "username": "IndoKnight3rd"
+              },
+              {
+                "end": 93,
+                "start": 82,
+                "username": "PrivKnight"
+              },
+              {
+                "end": 117,
+                "start": 105,
+                "username": "BaROQUE_EGO"
+              }
+            ]
+          }
+        },
+        "id": "1758123387728363520",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117889356988035085",
+        "name": "Javier | IndoKnight The 2nd",
+        "pinned_tweet_id": "1795085634568069628",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1758123387728363520/1718635535",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1897688926191800320/KAokAvbm_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5248,
+          "following_count": 2233,
+          "like_count": 64723,
+          "listed_count": 17,
+          "media_count": 2652,
+          "tweet_count": 13992
+        },
+        "url": "",
+        "username": "IndoKnight219",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

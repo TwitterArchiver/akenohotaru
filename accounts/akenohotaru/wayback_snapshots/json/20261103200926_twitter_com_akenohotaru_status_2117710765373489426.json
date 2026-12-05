@@ -1,0 +1,189 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2117710694217121792"
+      ]
+    },
+    "author_id": "1592697440343162880",
+    "conversation_id": "2117710765373489426",
+    "created_at": "2026-11-03T20:09:26.000Z",
+    "display_text_range": [
+      0,
+      10
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-03T21:09:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2117710765373489426"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/s8wlr2jYWN",
+          "end": 34,
+          "expanded_url": "https://x.com/akenohotaru/status/2117710765373489426/video/1",
+          "media_key": "13_2117710694217121792",
+          "start": 11,
+          "url": "https://t.co/s8wlr2jYWN"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117710765373489426",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2117710694217121792"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "喜欢全体出动抓你爹🤗 https://t.co/s8wlr2jYWN"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 30629,
+        "height": 800,
+        "media_key": "13_2117710694217121792",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2117710694217121792/img/zPrs5XElMKITerAA.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117710694217121792/vid/avc1/1280x800/4xPQBrAXgc0G9fS3.mp4"
+          },
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117710694217121792/vid/avc1/432x270/c1ffuP2eJfMEa2Tr.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117710694217121792/vid/avc1/1152x720/HtKWpzjAXQ1XFFB6.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2117710694217121792/pl/oaqK1kZtWvIZoskV.m3u8"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117710694217121792/vid/avc1/576x360/Gw8ZlIxgdo2EKGA3.mp4"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2117710694217121792"
+          ]
+        },
+        "author_id": "1592697440343162880",
+        "conversation_id": "2117710765373489426",
+        "created_at": "2026-11-03T20:09:26.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T21:09:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117710765373489426"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/s8wlr2jYWN",
+              "end": 34,
+              "expanded_url": "https://x.com/akenohotaru/status/2117710765373489426/video/1",
+              "media_key": "13_2117710694217121792",
+              "start": 11,
+              "url": "https://t.co/s8wlr2jYWN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117710765373489426",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2117710694217121792"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "喜欢全体出动抓你爹🤗 https://t.co/s8wlr2jYWN"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-16T01:54:11.000Z",
+        "description": "只是个人的小垃圾站/中文、廣東話、日本語、Eng/坐标广州/ENTJ/友跨🤗/💊四年药圈老资历/神农尝百草在世/ASD/enjoy：去抑制、微躁狂、动力增强，解离，三高的幻，生理及心理欣快/音游爱好者/maimai/J-POP、ボカロ、Hardcore、ACG/喜欢研究生物化学药理/互fo",
+        "id": "1592697440343162880",
+        "is_identity_verified": false,
+        "location": "九龍城寨廟街叉燒檔閣樓地鋪",
+        "most_recent_tweet_id": "2117710765373489426",
+        "name": "蛍_ヨホタル",
+        "pinned_tweet_id": "1928846227791294534",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1592697440343162880/1786898085",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1926727434595942400/rPrc1BdV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 265,
+          "following_count": 225,
+          "like_count": 1531,
+          "listed_count": 0,
+          "media_count": 167,
+          "tweet_count": 1352
+        },
+        "url": "",
+        "username": "akenohotaru",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

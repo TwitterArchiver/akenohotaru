@@ -1,0 +1,251 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2125902729172463616"
+      ]
+    },
+    "author_id": "1592697440343162880",
+    "conversation_id": "2125902740358627778",
+    "created_at": "2026-11-26T10:41:25.000Z",
+    "display_text_range": [
+      0,
+      6
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-26T11:41:25.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2125902740358627778"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/zbEPwlKpu4",
+          "end": 30,
+          "expanded_url": "https://x.com/akenohotaru/status/2125902740358627778/photo/1",
+          "media_key": "3_2125902729172463616",
+          "start": 7,
+          "url": "https://t.co/zbEPwlKpu4"
+        },
+        {
+          "display_url": "x.com/akenohotaru/st…",
+          "end": 54,
+          "expanded_url": "https://twitter.com/akenohotaru/status/2125899087069446294",
+          "start": 31,
+          "url": "https://t.co/IcggwbOOEY"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125902740358627778",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2125902729172463616"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125899087069446294",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "稍微试一下？ https://t.co/zbEPwlKpu4 https://t.co/IcggwbOOEY"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2125902729172463616",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYC5RMdbsAA_a3E.jpg",
+        "width": 3072
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2125899067876409344",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYC18FEbgAAe4pD.jpg",
+        "width": 3072
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125902729172463616"
+          ]
+        },
+        "author_id": "1592697440343162880",
+        "conversation_id": "2125902740358627778",
+        "created_at": "2026-11-26T10:41:25.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T11:41:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125902740358627778"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/zbEPwlKpu4",
+              "end": 30,
+              "expanded_url": "https://x.com/akenohotaru/status/2125902740358627778/photo/1",
+              "media_key": "3_2125902729172463616",
+              "start": 7,
+              "url": "https://t.co/zbEPwlKpu4"
+            },
+            {
+              "display_url": "x.com/akenohotaru/st…",
+              "end": 54,
+              "expanded_url": "https://twitter.com/akenohotaru/status/2125899087069446294",
+              "start": 31,
+              "url": "https://t.co/IcggwbOOEY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125902740358627778",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125902729172463616"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125899087069446294",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "稍微试一下？ https://t.co/zbEPwlKpu4 https://t.co/IcggwbOOEY"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125899067876409344"
+          ]
+        },
+        "author_id": "1592697440343162880",
+        "conversation_id": "2125899087069446294",
+        "created_at": "2026-11-26T10:26:54.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T11:26:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125899087069446294"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/9owWpnt8dD",
+              "end": 34,
+              "expanded_url": "https://x.com/akenohotaru/status/2125899087069446294/photo/1",
+              "media_key": "3_2125899067876409344",
+              "start": 11,
+              "url": "https://t.co/9owWpnt8dD"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125899087069446294",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2125899067876409344"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 12,
+          "like_count": 0,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "ちょっと試しないか？ https://t.co/9owWpnt8dD"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-16T01:54:11.000Z",
+        "description": "只是个人的小垃圾站/中文、廣東話、日本語、Eng/坐标广州/ENTJ/友跨🤗/💊四年药圈老资历/神农尝百草在世/ASD/enjoy：去抑制、微躁狂、动力增强，解离，三高的幻，生理及心理欣快/音游爱好者/maimai/J-POP、ボカロ、Hardcore、ACG/喜欢研究生物化学药理/互fo",
+        "id": "1592697440343162880",
+        "is_identity_verified": false,
+        "location": "九龍城寨廟街叉燒檔閣樓地鋪",
+        "most_recent_tweet_id": "2125902740358627778",
+        "name": "蛍_ヨホタル",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1592697440343162880/1794764135",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122021213828788224/nhc4TAit_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 278,
+          "following_count": 242,
+          "like_count": 1593,
+          "listed_count": 0,
+          "media_count": 178,
+          "tweet_count": 1394
+        },
+        "url": "",
+        "username": "akenohotaru",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

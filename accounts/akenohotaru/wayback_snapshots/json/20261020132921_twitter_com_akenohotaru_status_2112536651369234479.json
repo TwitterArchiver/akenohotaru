@@ -1,0 +1,491 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2112188044522790912",
+        "3_2112188050801602560",
+        "3_2112188056770084864",
+        "3_2112188063871029248"
+      ],
+      "media_source_tweet_id": [
+        "2112188069562757346",
+        "2112188069562757346",
+        "2112188069562757346",
+        "2112188069562757346"
+      ]
+    },
+    "author_id": "1592697440343162880",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2112536651369234479",
+    "created_at": "2026-10-20T13:29:21.000Z",
+    "display_text_range": [
+      0,
+      38
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-20T14:29:21.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112536651369234479"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2111752906257186816",
+          "start": 3,
+          "username": "ezilaiA"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/vdHlstMDox",
+          "end": 38,
+          "expanded_url": "https://x.com/ezilaiA/status/2112188069562757346/photo/1",
+          "media_key": "3_2112188044522790912",
+          "start": 15,
+          "url": "https://t.co/vdHlstMDox"
+        },
+        {
+          "display_url": "pic.x.com/vdHlstMDox",
+          "end": 38,
+          "expanded_url": "https://x.com/ezilaiA/status/2112188069562757346/photo/1",
+          "media_key": "3_2112188050801602560",
+          "start": 15,
+          "url": "https://t.co/vdHlstMDox"
+        },
+        {
+          "display_url": "pic.x.com/vdHlstMDox",
+          "end": 38,
+          "expanded_url": "https://x.com/ezilaiA/status/2112188069562757346/photo/1",
+          "media_key": "3_2112188056770084864",
+          "start": 15,
+          "url": "https://t.co/vdHlstMDox"
+        },
+        {
+          "display_url": "pic.x.com/vdHlstMDox",
+          "end": 38,
+          "expanded_url": "https://x.com/ezilaiA/status/2112188069562757346/photo/1",
+          "media_key": "3_2112188063871029248",
+          "start": 15,
+          "url": "https://t.co/vdHlstMDox"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112536651369234479",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "3_2112188044522790912"
+      },
+      {
+        "media_key": "3_2112188050801602560"
+      },
+      {
+        "media_key": "3_2112188056770084864"
+      },
+      {
+        "media_key": "3_2112188063871029248"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1201
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112188069562757346",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ezilaiA: 😨 https://t.co/vdHlstMDox"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1216,
+        "media_key": "3_2112188044522790912",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU__1eyboAABHLU.jpg",
+        "width": 832
+      },
+      {
+        "height": 1216,
+        "media_key": "3_2112188050801602560",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU__12LasAA7JkN.jpg",
+        "width": 832
+      },
+      {
+        "height": 1216,
+        "media_key": "3_2112188056770084864",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU__2MaagAAGlYt.jpg",
+        "width": 832
+      },
+      {
+        "height": 1216,
+        "media_key": "3_2112188063871029248",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU__2m3aUAAu7od.jpg",
+        "width": 832
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112188044522790912",
+            "3_2112188050801602560",
+            "3_2112188056770084864",
+            "3_2112188063871029248"
+          ],
+          "media_source_tweet_id": [
+            "2112188069562757346",
+            "2112188069562757346",
+            "2112188069562757346",
+            "2112188069562757346"
+          ]
+        },
+        "author_id": "1592697440343162880",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2112536651369234479",
+        "created_at": "2026-10-20T13:29:21.000Z",
+        "display_text_range": [
+          0,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T14:29:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112536651369234479"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2111752906257186816",
+              "start": 3,
+              "username": "ezilaiA"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/vdHlstMDox",
+              "end": 38,
+              "expanded_url": "https://x.com/ezilaiA/status/2112188069562757346/photo/1",
+              "media_key": "3_2112188044522790912",
+              "start": 15,
+              "url": "https://t.co/vdHlstMDox"
+            },
+            {
+              "display_url": "pic.x.com/vdHlstMDox",
+              "end": 38,
+              "expanded_url": "https://x.com/ezilaiA/status/2112188069562757346/photo/1",
+              "media_key": "3_2112188050801602560",
+              "start": 15,
+              "url": "https://t.co/vdHlstMDox"
+            },
+            {
+              "display_url": "pic.x.com/vdHlstMDox",
+              "end": 38,
+              "expanded_url": "https://x.com/ezilaiA/status/2112188069562757346/photo/1",
+              "media_key": "3_2112188056770084864",
+              "start": 15,
+              "url": "https://t.co/vdHlstMDox"
+            },
+            {
+              "display_url": "pic.x.com/vdHlstMDox",
+              "end": 38,
+              "expanded_url": "https://x.com/ezilaiA/status/2112188069562757346/photo/1",
+              "media_key": "3_2112188063871029248",
+              "start": 15,
+              "url": "https://t.co/vdHlstMDox"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112536651369234479",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2112188044522790912"
+          },
+          {
+            "media_key": "3_2112188050801602560"
+          },
+          {
+            "media_key": "3_2112188056770084864"
+          },
+          {
+            "media_key": "3_2112188063871029248"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1201
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112188069562757346",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ezilaiA: 😨 https://t.co/vdHlstMDox"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112188044522790912",
+            "3_2112188050801602560",
+            "3_2112188056770084864",
+            "3_2112188063871029248"
+          ]
+        },
+        "author_id": "2111752906257186816",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2112188069562757346",
+        "created_at": "2026-10-19T14:24:12.000Z",
+        "display_text_range": [
+          0,
+          1
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T15:24:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112188069562757346"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/vdHlstMDox",
+              "end": 25,
+              "expanded_url": "https://x.com/ezilaiA/status/2112188069562757346/photo/1",
+              "media_key": "3_2112188044522790912",
+              "start": 2,
+              "url": "https://t.co/vdHlstMDox"
+            },
+            {
+              "display_url": "pic.x.com/vdHlstMDox",
+              "end": 25,
+              "expanded_url": "https://x.com/ezilaiA/status/2112188069562757346/photo/1",
+              "media_key": "3_2112188050801602560",
+              "start": 2,
+              "url": "https://t.co/vdHlstMDox"
+            },
+            {
+              "display_url": "pic.x.com/vdHlstMDox",
+              "end": 25,
+              "expanded_url": "https://x.com/ezilaiA/status/2112188069562757346/photo/1",
+              "media_key": "3_2112188056770084864",
+              "start": 2,
+              "url": "https://t.co/vdHlstMDox"
+            },
+            {
+              "display_url": "pic.x.com/vdHlstMDox",
+              "end": 25,
+              "expanded_url": "https://x.com/ezilaiA/status/2112188069562757346/photo/1",
+              "media_key": "3_2112188063871029248",
+              "start": 2,
+              "url": "https://t.co/vdHlstMDox"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112188069562757346",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2112188044522790912"
+          },
+          {
+            "media_key": "3_2112188050801602560"
+          },
+          {
+            "media_key": "3_2112188056770084864"
+          },
+          {
+            "media_key": "3_2112188063871029248"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 7242,
+          "impression_count": 312067,
+          "like_count": 28050,
+          "quote_count": 9,
+          "reply_count": 65,
+          "retweet_count": 1201
+        },
+        "reply_settings": "everyone",
+        "text": "😨 https://t.co/vdHlstMDox"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-16T01:54:11.000Z",
+        "description": "🇭🇰🇯🇵/中文、廣東話、日本語、Eng/坐标广州/ENTJ/友跨🤗/💊四年药圈老资历/ASD/享受的体验：去抑制，焦虑解除，动力增强，解离，三高的幻，pr样、阿片样欣快/音游爱好者/maimai/ボカロ/ACG/超绝超赞喜欢生物化学and药理/互fo\nいぬ酱.疑？:@NanoCatfish",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 145,
+                "start": 133,
+                "username": "NanoCatfish"
+              }
+            ]
+          }
+        },
+        "id": "1592697440343162880",
+        "is_identity_verified": false,
+        "location": "九龍城寨廟街叉燒檔閣樓地鋪",
+        "most_recent_tweet_id": "2112536651369234479",
+        "name": "蛍_ヨホタル",
+        "pinned_tweet_id": "1928846227791294534",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1592697440343162880/1786898085",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1926727434595942400/rPrc1BdV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 256,
+          "following_count": 212,
+          "like_count": 1400,
+          "listed_count": 0,
+          "media_count": 138,
+          "tweet_count": 1239
+        },
+        "url": "",
+        "username": "akenohotaru",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-18T09:35:29.000Z",
+        "description": "I make AI slop. \n\nSupport my porn addiction.\nhttps://t.co/tP9QNqFuYo",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "patreon.com/c/Aialize",
+                "end": 68,
+                "expanded_url": "https://www.patreon.com/c/Aialize",
+                "start": 45,
+                "url": "https://t.co/tP9QNqFuYo"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "pixiv.net/en/users/12888…",
+                "end": 23,
+                "expanded_url": "https://www.pixiv.net/en/users/128885720",
+                "start": 0,
+                "url": "https://t.co/cgZpMLJ0t1"
+              }
+            ]
+          }
+        },
+        "id": "2111752906257186816",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112523724260020304",
+        "name": "ezilaiA",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111758427970244608/hPeRkR4X_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 940,
+          "following_count": 15,
+          "like_count": 50,
+          "listed_count": 1,
+          "media_count": 1,
+          "tweet_count": 7
+        },
+        "url": "https://t.co/cgZpMLJ0t1",
+        "username": "ezilaiA",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

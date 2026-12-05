@@ -1,0 +1,400 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2107062310598819840",
+        "3_2107062310611324928"
+      ],
+      "media_source_tweet_id": [
+        "2107062316714119225",
+        "2107062316714119225"
+      ]
+    },
+    "author_id": "1592697440343162880",
+    "conversation_id": "2107168788777230722",
+    "created_at": "2026-10-05T17:59:23.000Z",
+    "display_text_range": [
+      0,
+      71
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-05T18:59:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107168788777230722"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 47,
+          "start": 40,
+          "tag": "maimai"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2039323868280635392",
+          "start": 3,
+          "username": "momi_oxo"
+        },
+        {
+          "end": 38,
+          "id": "2051650549335089152",
+          "start": 30,
+          "username": "zuo_yee"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/QygKZFA1Gq",
+          "end": 71,
+          "expanded_url": "https://x.com/momi_oxo/status/2107062316714119225/photo/1",
+          "media_key": "3_2107062310598819840",
+          "start": 48,
+          "url": "https://t.co/QygKZFA1Gq"
+        },
+        {
+          "display_url": "pic.x.com/QygKZFA1Gq",
+          "end": 71,
+          "expanded_url": "https://x.com/momi_oxo/status/2107062316714119225/photo/1",
+          "media_key": "3_2107062310611324928",
+          "start": 48,
+          "url": "https://t.co/QygKZFA1Gq"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107168788777230722",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2107062310598819840"
+      },
+      {
+        "media_key": "3_2107062310611324928"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 27
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107062316714119225",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @momi_oxo: maimai PRiSM！みるく@zuo_yee \n#maimai https://t.co/QygKZFA1Gq"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1682,
+        "media_key": "3_2107062310598819840",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT3KAf7bQAAqo0R.jpg",
+        "width": 2048
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2107062310611324928",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT3KAf-aEAAiAbA.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107062310598819840",
+            "3_2107062310611324928"
+          ],
+          "media_source_tweet_id": [
+            "2107062316714119225",
+            "2107062316714119225"
+          ]
+        },
+        "author_id": "1592697440343162880",
+        "conversation_id": "2107168788777230722",
+        "created_at": "2026-10-05T17:59:23.000Z",
+        "display_text_range": [
+          0,
+          71
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T18:59:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107168788777230722"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 47,
+              "start": 40,
+              "tag": "maimai"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2039323868280635392",
+              "start": 3,
+              "username": "momi_oxo"
+            },
+            {
+              "end": 38,
+              "id": "2051650549335089152",
+              "start": 30,
+              "username": "zuo_yee"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/QygKZFA1Gq",
+              "end": 71,
+              "expanded_url": "https://x.com/momi_oxo/status/2107062316714119225/photo/1",
+              "media_key": "3_2107062310598819840",
+              "start": 48,
+              "url": "https://t.co/QygKZFA1Gq"
+            },
+            {
+              "display_url": "pic.x.com/QygKZFA1Gq",
+              "end": 71,
+              "expanded_url": "https://x.com/momi_oxo/status/2107062316714119225/photo/1",
+              "media_key": "3_2107062310611324928",
+              "start": 48,
+              "url": "https://t.co/QygKZFA1Gq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107168788777230722",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2107062310598819840"
+          },
+          {
+            "media_key": "3_2107062310611324928"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 27
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107062316714119225",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @momi_oxo: maimai PRiSM！みるく@zuo_yee \n#maimai https://t.co/QygKZFA1Gq"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107062310598819840",
+            "3_2107062310611324928"
+          ]
+        },
+        "author_id": "2039323868280635392",
+        "conversation_id": "2107062316714119225",
+        "created_at": "2026-10-05T10:56:18.000Z",
+        "display_text_range": [
+          0,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T11:56:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107062316714119225"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 33,
+              "start": 26,
+              "tag": "maimai"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 24,
+              "id": "2051650549335089152",
+              "start": 16,
+              "username": "zuo_yee"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/QygKZFA1Gq",
+              "end": 57,
+              "expanded_url": "https://x.com/momi_oxo/status/2107062316714119225/photo/1",
+              "media_key": "3_2107062310598819840",
+              "start": 34,
+              "url": "https://t.co/QygKZFA1Gq"
+            },
+            {
+              "display_url": "pic.x.com/QygKZFA1Gq",
+              "end": 57,
+              "expanded_url": "https://x.com/momi_oxo/status/2107062316714119225/photo/1",
+              "media_key": "3_2107062310611324928",
+              "start": 34,
+              "url": "https://t.co/QygKZFA1Gq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107062316714119225",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2107062310598819840"
+          },
+          {
+            "media_key": "3_2107062310611324928"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 19,
+          "impression_count": 2781,
+          "like_count": 227,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 27
+        },
+        "reply_settings": "everyone",
+        "text": "maimai PRiSM！みるく@zuo_yee \n#maimai https://t.co/QygKZFA1Gq"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-16T01:54:11.000Z",
+        "description": "🇭🇰🇯🇵/中文、廣東話、日本語、Eng/坐标广州/ENTJ/友跨🤗/💊四年药圈老资历/免费提供药物咨询/在戒阿片/ASD/享受的体验：去抑制，焦虑解除，动力增强，解离，三高的幻，pr样、阿片样欣快/音游爱好者/maimai/ボカロ/ACG/超绝超赞喜欢生物化学and药理/互fo\nいぬ酱.疑？:@NanoCatfish",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 159,
+                "start": 147,
+                "username": "NanoCatfish"
+              }
+            ]
+          }
+        },
+        "id": "1592697440343162880",
+        "is_identity_verified": false,
+        "location": "九龍城寨廟街叉燒檔閣樓地鋪",
+        "most_recent_tweet_id": "2107168788777230722",
+        "name": "蛍_ヨホタル",
+        "pinned_tweet_id": "1928846227791294534",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1592697440343162880/1786898085",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1926727434595942400/rPrc1BdV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 242,
+          "following_count": 206,
+          "like_count": 1237,
+          "listed_count": 0,
+          "media_count": 118,
+          "tweet_count": 1130
+        },
+        "url": "",
+        "username": "akenohotaru",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-01T12:48:02.000Z",
+        "description": "",
+        "id": "2039323868280635392",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2107148831188287864",
+        "name": "兎侑",
+        "pinned_tweet_id": "2060040447364612478",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2039323868280635392/1775110992",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2050077365632634880/EgajvLFM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1591,
+          "following_count": 27,
+          "like_count": 232,
+          "listed_count": 0,
+          "media_count": 52,
+          "tweet_count": 66
+        },
+        "url": "",
+        "username": "momi_oxo",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-05T13:10:03.000Z",
+        "description": "这里是作业！我喜欢你们= ᳐ᗜ ᴗ ᗜ ᳐= ੭ﾞ\n\n超爱milk喵\n好想有一天可以收集milk所有形态的cosplay",
+        "id": "2051650549335089152",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2099538535397363938",
+        "name": "来点作业",
+        "pinned_tweet_id": "2051656211754610805",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2051650549335089152/1777986857",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051651344931659776/82P9FCH6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 52,
+          "following_count": 45,
+          "like_count": 28,
+          "listed_count": 0,
+          "media_count": 4,
+          "tweet_count": 11
+        },
+        "url": "",
+        "username": "zuo_yee",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
